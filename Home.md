@@ -15,7 +15,7 @@ Welcome to the official wiki for our university project of ISIS3510
 | Pablo Lara       | p.laraf@uniandes.edu.co | [202116655] |
 | [Joan Amaya]       | email@example.com | [67890] |
 | [Nicolas Lara]       | email@example.com | [11223] |
-| [Name 4]       | email@example.com | [44556] |
+| Daniela Parra       | d.parram2@uniandes.edu.co | [202013036] |
 | [Name 5]       | email@example.com | [44556] |
 | [Name 6]       | email@example.com | [44556] |
 ---
