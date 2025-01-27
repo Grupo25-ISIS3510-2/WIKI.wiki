@@ -12,11 +12,11 @@ Welcome to the official wiki for our university project of ISIS3510
 
 | Name           | Email             | Code  |
 |----------------|------------------|-------|
-| Pablo Lara       | p.laraf@uniandes.edu.co | [202116655] |
-| [Joan Amaya]       | email@example.com | [67890] |
-| [Nicolas Lara]       | email@example.com | [11223] |
-| Daniela Parra       | d.parram2@uniandes.edu.co | [202013036] |
+| Pablo Lara       | p.laraf@uniandes.edu.co | 202116655 |
+| Joan Amaya       | email@example.com | [67890] |
+| Nicolas Lara       | email@example.com | [11223] |
+| Daniela Parra       | d.parram2@uniandes.edu.co | 202013036 |
 | Lucciano Franco       | l.francom@uniandes.edu.co | 202111458 |
-| [Name 6]       | email@example.com | [44556] |
+| Juan Jose Sierra       | j.sierraa@uniandes.edu.co | 202013642 |
 ---
 
