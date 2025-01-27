@@ -1,1 +1,22 @@
-Welcome to the WIKI wiki!
+# Universidad de los Andes
+
+Welcome to the official wiki for our university project of ISIS3510
+---
+
+## Project Overview
+
+
+---
+
+## Team Members
+
+| Name           | Email             | Code  |
+|----------------|------------------|-------|
+| Pablo Lara       | [p.laraf@uniandes.edu.co] | [202116655] |
+| [Joan Amaya]       | [email@example.com] | [67890] |
+| [Nicolas Lara]       | [email@example.com] | [11223] |
+| [Name 4]       | [email@example.com] | [44556] |
+| [Name 5]       | [email@example.com] | [44556] |
+| [Name 6]       | [email@example.com] | [44556] |
+---
+
