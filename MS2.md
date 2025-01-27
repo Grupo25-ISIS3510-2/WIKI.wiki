@@ -1,4 +1,4 @@
-# PROBLEMS (O1)
+# Problems (O1)
 
 - **University Gastronomic Offer**
 - **University Marketplace/Bartering App**
