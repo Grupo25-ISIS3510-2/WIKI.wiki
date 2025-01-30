@@ -18,4 +18,10 @@
 
 
 ---
-# Interview Structures
+# Summary of the interviews
+| Problems | Interview Summary |
+|----------|-------------------|
+|**University Gastronomic Offer** <br> *Interviewer: Juan Jose Sierra*|Link full interview: <br>Link summarized interview:|
+|**Sustainable Transportation on Campus**  <br> *Interviewer: Pablo Lara*|Link full interview: <br>Link summarized interview:|
+|**Sustainable Transportation on Campus**  <br> *Interviewer: Joan Sebastian Amaya Bohórquez*|Link full interview: <br>Link summarized interview:|
+|**Campus Interactive Map Application**<br>*Interviewer: Nicolás Lara*|Link full interview: <br>Link summarized interview:|
