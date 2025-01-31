@@ -84,7 +84,7 @@
 
 ---
 # Brainstorming Process (Divergence and Convergence)
-
+[Link Brainstorming Activity](https://app.mural.co/t/danielaparra9201/m/danielaparra9201/1738329114803/30fed6e525f62dae8cc85e73e97726f77721dc66?sender=u92c70f9104bfbb35002e4364)
 ---
 # Solution Prototype
 
