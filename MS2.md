@@ -67,10 +67,10 @@
 ###  Daniela's Interview Situations
 | Situation| What?|How?|Why?|Who?|
 |----------|------|----|----|----|
-|1|Difficulty in finding academic materials|Sometimes, they can't find the materials needed for their classes|They ask acquaintances who have already obtained the material to find out where to get it|They believe that finding specific materials for their field is difficult due to a lack of information on where to get them|Student, classmates, friends, professors, bookstores|
-|2|Organization and planning for obtaining materials|They do not plan ahead when purchasing or searching for materials and do it at the last minute|They prioritize materials based on urgency and cost obtaining the most affordable ones first|They are not always aware of what materials they will need in advance and prefer to resolve it as they go|Student, classmates, book vendors, online platforms|
-|3|Choosing Between Buying, Renting, or Reusing Materials|.|.|.|
-|4|.|.|.|.|
+|1|Sometimes, they can't find the materials needed for their classes|They ask acquaintances who have already obtained the material to find out where to get it|They believe that finding specific materials for their field is difficult due to a lack of information on where to get them|Student, classmates, friends, professors, bookstores|
+|2|They do not plan ahead when purchasing or searching for materials and do it at the last minute|They prioritize materials based on urgency and cost obtaining the most affordable ones first|They are not always aware of what materials they will need in advance and prefer to resolve it as they go|Student, classmates, book vendors, online platforms|
+|3|They decide whether to buy new materials look for second-hand options or borrow them|They prefer to borrow or reuse materials considering the environmental impact|They believe many students buy new materials due to a lack of information about second-hand options|Student, owners of used books, exchange platforms, libraries|
+|4|They accumulate materials after finishing a course|They keep them with the intention of lending, selling, or giving them away in the future|They want to recover their investment or help someone else who may need them later|Student, other classmates, new students, online buy/sell groups|
 
 ###  Juan Jose's Interview Situations
 | Situation| What?|How?|Why?|Who?|
