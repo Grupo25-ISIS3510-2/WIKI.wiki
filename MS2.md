@@ -39,6 +39,46 @@
 |2|Some students are unaware of the location of cafeterias, faculties and study spaces.|They ask other students or campus staff, search for information online, or scour the site to find what they need.|Signage may be insufficient or unclear, and new students are not yet familiar with the campus.|Mainly new students, but also those who don't usually explore campus often.|
 |3|Students prefer fast routes and rely on previous experience or asking others.|They use map apps, follow more experienced teammates, or try different paths until they find the most efficient one.|They seek to optimize their time to get to classes, cafeterias or other spaces faster without getting lost.|Students of all levels, especially those with tight schedules or who are unfamiliar with alternative routes.|
 |4|Some students have difficulty finding information about events, important dates, or changes in schedules.|They search social networks, ask colleagues or consult physical and digital bulletin boards.|Information is not always centralized or clearly communicated, leading to confusion.|Students from all faculties, especially those who are new or unfamiliar with official channels of communication.|
+
+###  Pablo's Interview Situations
+| Situation| What?|How?|Why?|Who?|
+|----------|------|----|----|----|
+|1|.|.|.|.|
+|2|.|.|.|.|
+|3|.|.|.|.|
+|4|.|.|.|.|
+
+###  Joan's Interview Situations
+| Situation| What?|How?|Why?|Who?|
+|----------|------|----|----|----|
+|1|.|.|.|.|
+|2|.|.|.|.|
+|3|.|.|.|.|
+|4|.|.|.|.|
+
+###  Nicolas's Interview Situations
+| Situation| What?|How?|Why?|Who?|
+|----------|------|----|----|----|
+|1|.|.|.|.|
+|2|.|.|.|.|
+|3|.|.|.|.|
+|4|.|.|.|.|
+
+###  Daniela's Interview Situations
+| Situation| What?|How?|Why?|Who?|
+|----------|------|----|----|----|
+|1|.|.|.|.|
+|2|.|.|.|.|
+|3|.|.|.|.|
+|4|.|.|.|.|
+
+###  Juan Jose's Interview Situations
+| Situation| What?|How?|Why?|Who?|
+|----------|------|----|----|----|
+|1|.|.|.|.|
+|2|.|.|.|.|
+|3|.|.|.|.|
+|4|.|.|.|.|
 ---
 # Journey Maps
 
