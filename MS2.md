@@ -33,14 +33,14 @@
 
 # Situations for each interview
 
---
+---
 # Journey Maps
 
---
+---
 # Brainstorming Process (Divergence and Convergence)
 
---
+---
 # Solution Prototype
 
---
+---
 # Video of the solution
