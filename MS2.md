@@ -32,7 +32,13 @@
 |**Campus Interactive Map Application**<br>*Interviewer: Lucciano Franco*|Link full interview: [Interview](https://github.com/user-attachments/assets/e2020794-8fcc-443c-8a5b-02338f3f9f8c)<br>Link summarized interview: [Interview Short](https://github.com/user-attachments/assets/5b06eb77-1c65-4e8e-a7d5-7deef4420f79)|
 
 # Situations for each interview
-
+###  Lucciano's Interview Situations
+| Situation| What?|How?|Why?|Who?|
+|----------|------|----|----|----|
+|1|New students often get lost and enter the wrong classrooms or arrive late.|They try to find their way around by asking other people, checking printed maps, or using their phone's GPS. However, many times these methods are inaccurate or take time.|The campus is large and complex, with limited or confusing signage, making it difficult for new students to locate their classrooms quickly.|Any new students who are not yet familiar with campus layout.|
+|2|Some students are unaware of the location of cafeterias, faculties and study spaces.|They ask other students or campus staff, search for information online, or scour the site to find what they need.|Signage may be insufficient or unclear, and new students are not yet familiar with the campus.|Mainly new students, but also those who don't usually explore campus often.|
+|3|Students prefer fast routes and rely on previous experience or asking others.|They use map apps, follow more experienced teammates, or try different paths until they find the most efficient one.|They seek to optimize their time to get to classes, cafeterias or other spaces faster without getting lost.|Students of all levels, especially those with tight schedules or who are unfamiliar with alternative routes.|
+|4|Some students have difficulty finding information about events, important dates, or changes in schedules.|They search social networks, ask colleagues or consult physical and digital bulletin boards.|Information is not always centralized or clearly communicated, leading to confusion.|Students from all faculties, especially those who are new or unfamiliar with official channels of communication.|
 ---
 # Journey Maps
 
