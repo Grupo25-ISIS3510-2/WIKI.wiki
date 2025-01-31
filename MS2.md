@@ -67,7 +67,7 @@
 ###  Daniela's Interview Situations
 | Situation| What?|How?|Why?|Who?|
 |----------|------|----|----|----|
-|1|.|.|.|.|
+|1|Sometimes they can't find the materials needed for their classes|.|.|.|
 |2|.|.|.|.|
 |3|.|.|.|.|
 |4|.|.|.|.|
@@ -81,11 +81,10 @@
 |4|.|.|.|.|
 ---
 # Journey Maps
-
+![Journey Map - U_Marketplace](https://github.com/user-attachments/assets/4014ac51-17fb-40d9-aa9f-ff1017291d1f)
 ---
 # Brainstorming Process (Divergence and Convergence)
-[Link Brainstorming Activity](https://app.mural.co/t/danielaparra9201/m/danielaparra9201/1738329114803/30fed6e525f62dae8cc85e73e97726f77721dc66?sender=u92c70f9104bfbb35002e4364)<br>
-First we made the choice of the two problems on which we are going to start working, this was done taking into account the interviews and the journey maps. In addition to this, each one told us their experience and commented on how likely they saw the realization of their problem. After that, in class we had a brainstorming session (**Divergence**) where everyone gave ideas of possible solutions to the two chosen problems **University Gastronomic Offer** and **University Marketplace/Bartering App**. And finally, we filtered the solutions (**Convergence**) in four categories (The rational choice, The most likely to delight, The darling and The long shot), and with this we decided to choose the **University Marketplace/Bartering App problem**.
+
 
 ---
 # Solution Prototype
