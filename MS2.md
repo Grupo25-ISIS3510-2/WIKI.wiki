@@ -29,4 +29,7 @@
 |**Sustainable Transportation on Campus**  <br> *Interviewer: Joan Sebastian Amaya Bohórquez*|Link full interview: <br>Link summarized interview:|
 |**Campus Interactive Map Application**<br>*Interviewer: Nicolás Lara*|Link full interview: <br>Link summarized interview:|
 |**University Marketplace/Bartering App** <br> *Interviewer: Daniela Parra*|Link full interview: <br>Link summarized interview:|
-|**Campus Interactive Map Application**<br>*Interviewer: Lucciano Franco*|Link full interview: [Interview](https://github.com/user-attachments/assets/e2020794-8fcc-443c-8a5b-02338f3f9f8c)<br>Link summarized interview:|
+|**Campus Interactive Map Application**<br>*Interviewer: Lucciano Franco*|Link full interview: [Interview](https://github.com/user-attachments/assets/e2020794-8fcc-443c-8a5b-02338f3f9f8c)<br>Link summarized interview: [Interview Short](https://github.com/user-attachments/assets/5b06eb77-1c65-4e8e-a7d5-7deef4420f79)|
+
+
+
