@@ -75,10 +75,10 @@
 ###  Juan Jose's Interview Situations
 | Situation| What?|How?|Why?|Who?|
 |----------|------|----|----|----|
-|1|.|.|.|.|
-|2|.|.|.|.|
-|3|.|.|.|.|
-|4|.|.|.|.|
+|1|University students have difficulty finding affordable restaurants near the campus because most options are too expensive.|Many nearby restaurants target a wealthier audience and have high prices that don’t fit within a student’s budget. This makes it hard for students to find reasonably priced options.|Students are often on a tight budget, and this creates frustration when they can't find food options that meet their financial needs.|A university student who is looking for a place to eat but feels frustrated because the restaurants around the campus are too expensive for their budget.|
+|2|Students struggle to find contact information for local restaurants.|Many restaurants don’t display their phone numbers or offer an easy way to get in touch. Others only allow communication through food delivery platforms that are not always clear or reliable.|The lack of direct contact details creates frustration for students who want to place orders for takeaway or make reservations.|A student who wants to order from a nearby restaurant but can’t find a phone number or email address to contact them directly.|
+|3|University students often can’t find restaurants with available tables during peak hours because they’re full.|Due to the high number of students and workers in the area, popular restaurants are frequently packed. Many places near the university have limited seating, and finding an available table during lunch hours is difficult.|The high demand during lunchtime exceeds the number of available tables at nearby restaurants, leading to long wait times or the inability to dine there.|A student who arrives at a restaurant during lunch hour only to find that there are no available tables, forcing them to wait too long to eat.|
+|4|Students can’t easily find trustworthy reviews or opinions about local restaurants.|Online reviews are often inconsistent, unhelpful, or seem fake due to marketing campaigns. Students don’t have time to sift through lengthy or unreliable reviews to make a good choice.|The lack of reliable and transparent reviews makes it hard for students to make informed decisions about which restaurants to try.|A student who wants to know if a restaurant is good but finds online reviews unclear or untrustworthy, making it hard to decide whether to give it a try.|
 ---
 # Journey Maps
 ![Journey Map - U_Marketplace](https://github.com/user-attachments/assets/4014ac51-17fb-40d9-aa9f-ff1017291d1f)
