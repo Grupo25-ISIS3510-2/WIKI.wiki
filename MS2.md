@@ -51,7 +51,7 @@
 ###  Joan's Interview Situations
 | Situation| What?|How?|Why?|Who?|
 |----------|------|----|----|----|
-|1|.|.|.|.|
+|1|People avoid using bicycles due to safety concerns in the city.|They look worried and hesitant when considering this transportation option; they prefer taking buses or walking long distances instead of using a bike.|There is a high rate of bike theft, a lack of safe bike lanes, and poor lighting in some areas of the city.|Workers and students looking for a fast and affordable alternative but afraid for their safety when riding a bike.|
 |2|.|.|.|.|
 |3|.|.|.|.|
 |4|.|.|.|.|
