@@ -57,12 +57,13 @@
 |4|People who own cars don’t even consider public transport as an option.|They feel frustrated and unwilling to use public transportation, preferring to endure traffic rather than take a bus.|Public transport is overcrowded, unreliable, unsafe, and uncomfortable (e.g., TransMilenio is chaotic, slow, and often dangerous).|Car owners who might be open to alternative transport options but refuse to use the existing public transit system due to its poor quality.|
 
 ###  Nicolas's Interview Situations
-| Situation| What?|How?|Why?|Who?|
-|----------|------|----|----|----|
-|1|.|.|.|.|
-|2|.|.|.|.|
-|3|.|.|.|.|
-|4|.|.|.|.|
+| Situation | What? | How? | Why? | Who? |  
+|-----------|-------|------|------|------|  
+| 1 | Valentina struggled to navigate the campus during her first semester, especially with buildings that were not main landmarks. | She initially used a digital map but lost it, leading to confusion and stress. She had to rely on asking for directions or trial and error. | The campus layout is not intuitive for new students, and there are no effective wayfinding tools. The lack of clear orientation systems causes unnecessary stress. | Valentina (a first-year student), other new students, and university staff who design navigation systems. |  
+| 2 | Valentina had difficulty finding a classroom for an exam in an unfamiliar building, which caused her to be late. | She felt stressed and pressured because the situation disrupted her schedule and could negatively impact her performance. | The absence of clear directions and accessible resources forces students to rely on external help, highlighting a need for improved campus navigation. | Valentina, other students taking exams in unfamiliar buildings, and university staff responsible for campus wayfinding. |  
+| 3 | After suffering an Achilles injury, Valentina struggled to find accessible routes around campus. | She felt frustrated and physically uncomfortable because mobility became more challenging. The lack of clear accessible paths made navigation even harder. | The university lacks designated pathways and signage for students with mobility issues, making it difficult for them to move freely. | Valentina, other students with temporary or permanent disabilities, and university administrators responsible for accessibility. |  
+| 4 | Valentina expressed interest in a mobile app that provides real-time updates on accessibility, crowd levels, and closures. | She was excited about the idea and believed it would save time and prevent unnecessary detours. | Current navigation methods (physical maps, word-of-mouth directions) are inefficient, and a digital solution could improve efficiency and reduce stress. | Valentina, new students unfamiliar with the campus, and university decision-makers who could implement the tool. |  
+
 
 ###  Daniela's Interview Situations
 | Situation| What?|How?|Why?|Who?|
