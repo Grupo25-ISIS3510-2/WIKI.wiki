@@ -56,7 +56,7 @@
 |3|People find it difficult to rent bicycles due to unclear pricing and lack of guarantees.|They feel frustrated and hesitant because they don’t know if the price is fair or if the bike is in good condition.|There is no standardized pricing, some rentals are too expensive, and users fear being charged extra for damages they didn’t cause.|Potential renters who want an affordable and reliable service but are unsure about hidden fees and bike conditions.|
 |4|People who own cars don’t even consider public transport as an option.|They feel frustrated and unwilling to use public transportation, preferring to endure traffic rather than take a bus.|Public transport is overcrowded, unreliable, unsafe, and uncomfortable (e.g., TransMilenio is chaotic, slow, and often dangerous).|Car owners who might be open to alternative transport options but refuse to use the existing public transit system due to its poor quality.|
 
-###  Nicolas's Interview Situations
+###  Nicolas' Interview Situations
 | Situation | What? | How? | Why? | Who? |  
 |-----------|-------|------|------|------|  
 | 1 | Valentina struggled to navigate the campus during her first semester, especially with buildings that were not main landmarks. | She initially used a digital map but lost it, leading to confusion and stress. She had to rely on asking for directions or trial and error. | The campus layout is not intuitive for new students, and there are no effective wayfinding tools. The lack of clear orientation systems causes unnecessary stress. | Valentina (a first-year student), other new students, and university staff who design navigation systems. |  
