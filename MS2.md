@@ -83,6 +83,8 @@
 ---
 # Journey Maps
 ![Journey Map - U_Marketplace](https://github.com/user-attachments/assets/4014ac51-17fb-40d9-aa9f-ff1017291d1f)
+![Journey Map - Gastronomic Offer](https://github.com/user-attachments/assets/919f24a5-e205-481a-855c-efb5e353c605)
+
 ---
 # Brainstorming Process (Divergence and Convergence)
 
