@@ -41,12 +41,13 @@
 |4|Some students have difficulty finding information about events, important dates, or changes in schedules.|They search social networks, ask colleagues or consult physical and digital bulletin boards.|Information is not always centralized or clearly communicated, leading to confusion.|Students from all faculties, especially those who are new or unfamiliar with official channels of communication.|
 
 ###  Pablo's Interview Situations
-| Situation| What?|How?|Why?|Who?|
-|----------|------|----|----|----|
-|1|.|.|.|.|
-|2|.|.|.|.|
-|3|.|.|.|.|
-|4|.|.|.|.|
+
+| Situation | What? | How? | Why? | Who? |
+|-----------|------|------|------|------|
+| **1** | Gabriel commutes daily to the university, primarily using Transmilenio, which takes him 20 to 30 minutes. He occasionally shares rides through Wills. | He experiences overcrowding in buses, especially during peak hours, but does not face significant delays or lack of routes. In shared rides, he engages in conversations that make the trip more enjoyable. | He chooses public transport for its cost-effectiveness and reliability but prefers shared rides for comfort and a less stressful commute. | Gabriel, Transmilenio passengers, bus drivers, Wills users, and ride-sharing drivers. |
+| **2** | When using Wills, Gabriel and the other passengers divide the cost of the ride. Sometimes the driver sets a fixed fare, while in other cases, the cost of fuel is split among passengers. | The process is generally smooth, but there can be inconsistencies in how payment is handled, leading to occasional confusion. | Fixed fares make the payment process more straightforward, while cost-sharing based on fuel can be seen as fairer, especially for longer trips. | Gabriel, Wills drivers, and other passengers. |
+| **3** | Gabriel is interested in an app that facilitates ride-sharing and provides rental options for sustainable transport like bicycles and e-scooters. | He would try the app initially, but his continued use would depend on pricing, route availability, and the number of vehicles and drivers on the platform. | He values affordability and convenience. Sustainable transport interests him, but efficiency remains his priority. If the rental stations are too far, they may not be practical. | Gabriel, app developers, university administration, and students. |
+| **4** | Gabriel believes the university should take a more active role in promoting sustainable transportation. He suggests offering incentives like free or discounted parking for electric vehicles. | He argues that financial benefits are the strongest motivator for behavioral change. If the university partners with mobility services or provides rewards through an app, it could encourage student participation. | Economic incentives provide tangible benefits, making students more likely to adopt sustainable transportation. Without these advantages, they may hesitate to switch from traditional options. | University administration, students, and potential mobility partners. |
 
 ###  Joan's Interview Situations
 | Situation| What?|How?|Why?|Who?|
