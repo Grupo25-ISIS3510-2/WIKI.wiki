@@ -92,6 +92,6 @@
 
 ---
 # Solution Prototype
-
+[solution prototype](https://www.figma.com/proto/qMYyoytO0ycCNCnW0VwAtR/Untitled?node-id=2-2&p=f&t=mMG7Oieu3JM1liRA-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1)
 ---
 # Video of the solution
