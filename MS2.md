@@ -52,9 +52,9 @@
 | Situation| What?|How?|Why?|Who?|
 |----------|------|----|----|----|
 |1|People avoid using bicycles due to safety concerns in the city.|They look worried and hesitant when considering this transportation option; they prefer taking buses or walking long distances instead of using a bike.|There is a high rate of bike theft, a lack of safe bike lanes, and poor lighting in some areas of the city.|Workers and students looking for a fast and affordable alternative but afraid for their safety when riding a bike.|
-|2|.|.|.|.|
-|3|.|.|.|.|
-|4|.|.|.|.|
+|2|People are reluctant to rent out their bicycles to strangers.|They feel uneasy and doubtful about sharing their personal bike with someone they don’t know.|There is a lack of trust in peer-to-peer rental services, fear of theft or damage, and no clear system to ensure accountability.|Bicycle owners who might be interested in earning extra money but worry about losing or damaging their bike.|
+|3|People find it difficult to rent bicycles due to unclear pricing and lack of guarantees.|They feel frustrated and hesitant because they don’t know if the price is fair or if the bike is in good condition.|There is no standardized pricing, some rentals are too expensive, and users fear being charged extra for damages they didn’t cause.|Potential renters who want an affordable and reliable service but are unsure about hidden fees and bike conditions.|
+|4|People who own cars don’t even consider public transport as an option.|They feel frustrated and unwilling to use public transportation, preferring to endure traffic rather than take a bus.|Public transport is overcrowded, unreliable, unsafe, and uncomfortable (e.g., TransMilenio is chaotic, slow, and often dangerous).|Car owners who might be open to alternative transport options but refuse to use the existing public transit system due to its poor quality.|
 
 ###  Nicolas's Interview Situations
 | Situation| What?|How?|Why?|Who?|
