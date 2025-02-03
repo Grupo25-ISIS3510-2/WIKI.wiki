@@ -8,8 +8,8 @@
 # Solution description
 
 ---
-# XYempathy maps 
+# XY Empathy maps 
 
 ---
-# YXpersonas
+# YX Personas
 
