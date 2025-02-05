@@ -9,6 +9,8 @@
 
 ---
 # XY Empathy maps 
+![They believe that social media groups are messy and not secure enough](https://github.com/user-attachments/assets/c828266d-e91a-48c0-aa73-cb9dc72491eb)
+
 
 ---
 # YX Personas
