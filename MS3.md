@@ -9,9 +9,14 @@
 
 ---
 # XY Empathy maps 
+* ## Joan Amaya's empathy map 
 ![They believe that social media groups are messy and not secure enough](https://github.com/user-attachments/assets/c828266d-e91a-48c0-aa73-cb9dc72491eb)
-
+* ## Lucciano Franco's empathy map
+![Empathy map Template Lucciano_MS2](https://github.com/user-attachments/assets/b35ce3e2-5ecc-4cc6-9c22-cb9b1ed9e9d9)
 
 ---
-# YX Personas
 
+
+# YX Personas
+* ## Lucciano Franco's persona profile
+![personaComplete_page-0001](https://github.com/user-attachments/assets/dabfa8f8-9a8b-44d7-be1a-ff2606637f6a)
