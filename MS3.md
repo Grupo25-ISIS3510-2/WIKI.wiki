@@ -26,7 +26,7 @@ By implementing this solution, we are not just addressing an economic challenge 
 * ## Daniela Parra's Buyer empathy map
 ![Buyer Empathy Map](https://github.com/user-attachments/assets/2aa8ac43-4450-40d4-82ba-15b261419864)
 * ## Nicolas Lara's Buyer empathy map
-![Empathy map Template_2025-02-07_21-22-20](https://github.com/user-attachments/assets/5ce30db7-8f17-446f-aba3-1bd2eb7fa97a)
+![Empathy map](https://github.com/user-attachments/assets/b257d061-a781-4b7c-a925-df4279aa9ef4)
 * ## Joan Amaya's Seller empathy map 
 ![They believe that social media groups are messy and not secure enough](https://github.com/user-attachments/assets/c828266d-e91a-48c0-aa73-cb9dc72491eb)
 * ## Lucciano Franco's Seller empathy map
