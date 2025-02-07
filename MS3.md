@@ -4,8 +4,6 @@
 ---
 # Problem descriptions and the decision
 
----
-# Solution description
 
 ---
 # XY Empathy maps 
@@ -25,3 +23,6 @@
 # YX Personas
 * ## Lucciano Franco's Seller persona profile
 ![personaComplete_page-0001](https://github.com/user-attachments/assets/dabfa8f8-9a8b-44d7-be1a-ff2606637f6a)
+
+---
+# Solution description
