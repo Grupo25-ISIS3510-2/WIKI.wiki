@@ -27,7 +27,8 @@ By implementing this solution, we are not just addressing an economic challenge 
 ![Buyer Empathy Map](https://github.com/user-attachments/assets/2aa8ac43-4450-40d4-82ba-15b261419864)
 * ## Juan Jose Sierra's Seller empathy map
 ![Empathy Map](https://github.com/user-attachments/assets/c9158f52-b787-43b6-8464-685c9a6045a1)
-
+* ## Class's Seller empathy map
+![EmpatyMap](https://github.com/user-attachments/assets/ed87e5c3-58b8-48c5-af6d-7b307ba468e7)
 
 ---
 
@@ -35,6 +36,8 @@ By implementing this solution, we are not just addressing an economic challenge 
 # YX Personas
 * ## Lucciano Franco's Seller persona profile
 ![personaComplete_page-0001](https://github.com/user-attachments/assets/dabfa8f8-9a8b-44d7-be1a-ff2606637f6a)
+* ## Class's Seller persona profile
+![Persona](https://github.com/user-attachments/assets/d65dc0ba-1fb3-4956-9b37-de9dbb177b25)
 
 ---
 # Solution description
