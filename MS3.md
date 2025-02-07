@@ -4,6 +4,18 @@
 ---
 # Problem descriptions and the decision
 
+In university communities, the excessive accumulation of unused academic materials has led to financial strain, inefficiency, and environmental waste. Many students struggle to afford new books and supplies, while countless others let their once-needed materials collect dust or end up in the trash. This issue not only affects individual students but also contributes to a cycle of unnecessary consumption.
+
+To address this, we propose a structured and efficient system that enables students to easily exchange, sell, or donate academic resources within their own university. By creating a well-organized way to connect students who need materials with those who no longer use them, we encourage a culture of sustainability, affordability, and collaboration. This system allows students to find specific items for their courses without relying on overpriced new products or chaotic social media groups.
+
+One of the key advantages of this solution is its ability to foster trust within the university community. Unlike external marketplaces, where buyers and sellers often lack verification, our approach ensures that transactions occur within a safe and controlled environment. By doing so, we reduce scams, improve accessibility, and increase student engagement in resource-sharing.
+
+Additionally, this initiative reduces the environmental impact of academic consumption. Instead of continuously purchasing new materials that require production, transportation, and packaging, students can reuse and repurpose existing resources, ultimately promoting a more eco-friendly academic culture.
+
+Beyond financial and environmental benefits, this system enhances the student experience by making essential resources more accessible and reducing academic barriers. Whether through barter, discounted sales, or donations, the exchange of materials strengthens the university community and supports students in achieving their educational goals with fewer obstacles.
+
+By implementing this solution, we are not just addressing an economic challenge but also creating a smarter, greener, and more connected academic environment.
+
 
 ---
 # XY Empathy maps 
