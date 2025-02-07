@@ -1,5 +1,6 @@
 # Brainstorming process
 [Link Brainstorming](https://app.mural.co/t/juanjoseworkspace6265/m/juanjoseworkspace6265/1738329139514/25e96d1cfac92bebc831a411a787447b7145e634?sender=u92c70f9104bfbb35002e4364)
+
 For the brainstorming process, once the decision was made that we were going to work on the university's marketplace App, we began to draw out the Smart Features we saw in this problem. Where we all started to give ideas of what Features we considered relevant and customized to give an additional experience to the users. This process can be seen in the Mural we made.
 
 ---
