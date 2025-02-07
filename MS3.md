@@ -23,18 +23,22 @@ By implementing this solution, we are not just addressing an economic challenge 
 
 ---
 # XY Empathy maps 
+* ## Daniela Parra's Buyer empathy map
+![Buyer Empathy Map](https://github.com/user-attachments/assets/2aa8ac43-4450-40d4-82ba-15b261419864)
+* ## Nicolas Lara's Buyer empathy map
+![Empathy map Template_2025-02-07_21-22-20](https://github.com/user-attachments/assets/5ce30db7-8f17-446f-aba3-1bd2eb7fa97a)
 * ## Joan Amaya's Seller empathy map 
 ![They believe that social media groups are messy and not secure enough](https://github.com/user-attachments/assets/c828266d-e91a-48c0-aa73-cb9dc72491eb)
 * ## Lucciano Franco's Seller empathy map
 ![Empathy map Template Lucciano_MS2](https://github.com/user-attachments/assets/b35ce3e2-5ecc-4cc6-9c22-cb9b1ed9e9d9)
-* ## Daniela Parra's Buyer empathy map
-![Buyer Empathy Map](https://github.com/user-attachments/assets/2aa8ac43-4450-40d4-82ba-15b261419864)
 * ## Juan Jose Sierra's Seller empathy map
 ![Empathy Map](https://github.com/user-attachments/assets/c9158f52-b787-43b6-8464-685c9a6045a1)
 * ## Class's Seller empathy map
 ![EmpatyMap](https://github.com/user-attachments/assets/ed87e5c3-58b8-48c5-af6d-7b307ba468e7)
 
 ---
+
+
 
 
 # YX Personas
