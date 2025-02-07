@@ -3,6 +3,8 @@
 
 For the brainstorming process, once the decision was made that we were going to work on the university's marketplace App, we began to draw out the Smart Features we saw in this problem. Where we all started to give ideas of what Features we considered relevant and customized to give an additional experience to the users. This process can be seen in the Mural we made.
 
+For the decision process we did a (Divergence) activity where everyone in the group brainstormed possible solutions that we saw as viable to solve the problem. After that, we did a (Convergence) activity, where we categorized each idea into (The rational choice, The most likely to delight, The darling and The long shot), once this was done we could see more clearly which ideas are more relevant and possible.
+
 ---
 # Problem descriptions and the decision
 
