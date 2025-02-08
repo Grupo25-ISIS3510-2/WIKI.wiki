@@ -46,6 +46,9 @@ By implementing this solution, we are not just addressing an economic challenge 
 ![personaComplete_page-0001](https://github.com/user-attachments/assets/dabfa8f8-9a8b-44d7-be1a-ff2606637f6a)
 * ## Class's Seller persona profile
 ![Persona](https://github.com/user-attachments/assets/d65dc0ba-1fb3-4956-9b37-de9dbb177b25)
+* ## Daniela Parra's Seller persona profile
+![Camila Escobar (1)](https://github.com/user-attachments/assets/8cc28f66-21d3-4a5a-93a8-b0c0d25bc1a9)
+
 
 ---
 # Solution description
