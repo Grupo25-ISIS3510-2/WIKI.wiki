@@ -16,8 +16,8 @@ The proposed solution is a mobile platform designed to facilitate the buying, se
 # PAS
 |Problem|Alternatives|Solution|
 |----------------|------------------|-------|
-| Academic materials, such as books or lab tools, become unused after courses are completed, leading to waste.|Promote social media groups as a way to exchange materials among students.|Develop a mobile platform that structures and organizes the buying, selling, and exchanging of academic materials within the university community.|
-|.|.|.|
+|PAS 1| Academic materials, such as books or lab tools, become unused after courses are completed, leading to waste.|Promote social media groups as a way to exchange materials among students.|Develop a mobile platform that structures and organizes the buying, selling, and exchanging of academic materials within the university community.|
+|PAS 2|.|.|.|
 |.|.|.|
 |.|.|.|
 |.|.|.|
