@@ -8,7 +8,7 @@ University communities often face challenges with the management and reuse of ac
 The proposed solution is a mobile platform designed to facilitate the buying, selling, and exchanging of academic materials within the university community. This platform will feature a barter system to allow students to trade items without monetary transactions and a faculty filter to help users find materials relevant to their academic field. By providing a structured and efficient environment, the platform aims to reduce waste, lower costs for students, and promote the reuse of academic resources.
 
 ---
-# Personas
+# Analytic Persona
 - You have to add 1 extra persona(It must be an analytics persona)for the problem. An analytic persona is different from a perspective user. The Persona must follow the guidelines specified on chapter 3 of the book
 
 
