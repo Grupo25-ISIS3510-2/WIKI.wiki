@@ -18,7 +18,7 @@ The proposed solution is a mobile platform designed to facilitate the buying, se
 |------|--------------|------------------|-------|
 |PAS1| Academic materials, such as books or lab tools, become unused after courses are completed, leading to waste.|Promote social media groups as a way to exchange materials among students.|Develop a mobile platform that structures and organizes the buying, selling, and exchanging of academic materials within the university community.|
 |PAS2|Finding safe places for university students to exchange items.|Setting up meeting points and locations where neither party feels unsafe, using platforms like WhatsApp, Instagram, or Facebook Messenger.|Establishing a nearby location commonly recognized as safe within an interactive map in an application.|
-|.|.|.|.|
+|PAS3|Students face difficulties finding specific materials for their courses due to the lack of centralized platforms.|Implement a university directory that connects students with local resources.|Design a mobile application that allows students to search for academic materials using filters by faculty or field of study.|
 |.|.|.|.|
 |.|.|.|.|
 |.|.|.|.|
