@@ -9,9 +9,20 @@
 
 --- 
 # PAS
-. You have to include a Problems-Alternative-Solutions(PAS) diagram in your report. It must have at least YXPAS.
-- YX: At least 12 for the groups of 6
-- “These PAS must follow the guidelines of the slides/book of the course.”
+|Problem|Alternatives|Solution|
+|----------------|------------------|-------|
+|.|.|.|
+|.|.|.|
+|.|.|.|
+|.|.|.|
+|.|.|.|
+|.|.|.|
+|.|.|.|
+|.|.|.|
+|.|.|.|
+|.|.|.|
+|.|.|.|
+|.|.|.|
 
 
 --- 
