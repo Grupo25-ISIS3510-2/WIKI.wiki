@@ -1,6 +1,11 @@
 # Description of the problems and the proposed solution (MUST)
-- You have to write two short descriptions, one for the problem selected and the other for the proposed solution. “If  you do not deliver this, your  deliverable will not begraded. These two descriptions must be at the beginning of the MS4 page.”
+### Problem Description
 
+University communities often face challenges with the management and reuse of academic materials. Many resources, such as books, lab coats, and calculators, are purchased for specific courses but become unused after the semester ends. This leads to unnecessary waste and increased costs for students, as acquiring new materials can be expensive. Current alternatives, such as social media groups or general marketplaces, lack organization and fail to meet the specific needs of university students seeking academic items.
+
+### Solution Description
+
+The proposed solution is a mobile platform designed to facilitate the buying, selling, and exchanging of academic materials within the university community. This platform will feature a barter system to allow students to trade items without monetary transactions and a faculty filter to help users find materials relevant to their academic field. By providing a structured and efficient environment, the platform aims to reduce waste, lower costs for students, and promote the reuse of academic resources.
 
 ---
 # Personas
