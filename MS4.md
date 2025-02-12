@@ -1,4 +1,4 @@
-# Description of the problems and the proposed solution (MUST)
+# Description of the problems and the proposed solution
 ### Problem Description
 
 University communities often face challenges with the management and reuse of academic materials. Many resources, such as books, lab coats, and calculators, are purchased for specific courses but become unused after the semester ends. This leads to unnecessary waste and increased costs for students, as acquiring new materials can be expensive. Current alternatives, such as social media groups or general marketplaces, lack organization and fail to meet the specific needs of university students seeking academic items.
