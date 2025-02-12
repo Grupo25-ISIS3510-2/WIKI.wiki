@@ -37,12 +37,18 @@ The proposed solution is a mobile platform designed to facilitate the buying, se
 
 --- 
 # Business questions 
-- You have todeliver 10 business questions. It must have at least the specified number of questions per type as follows:
-•Type 1: 1 question 
-•Type 2: 4 questions 
-•Type 3: 3 questions
-•Type 4: 1 question 
-•Type 5: 1 question
+|Question|Type|Justification|
+|----------------|------------------|-------|
+|.|1|.|
+|.|2|.|
+|.|2|.|
+|.|2|.|
+|.|2|.|
+|.|3|.|
+|.|3|.|
+|.|3|.|
+|.|4|.|
+|.|5|.|
 
 
 ---
