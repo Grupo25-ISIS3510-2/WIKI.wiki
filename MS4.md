@@ -24,7 +24,7 @@ The proposed solution is a mobile platform designed to facilitate the buying, se
 |PAS6|Students often don’t know what materials will be available for exchange or sale within their university.|Rely on physical bulletin boards or informal social media groups to inform others about available items.|Create a mobile platform that allows students to list materials available for exchange or sale, and send notifications to interested users when relevant items are added.|
 |PAS7|The lack of transparency and control over the condition of exchanged materials can lead to distrust between students.|Rely on seller descriptions in non-specialized platforms, without proper verification of material condition.|Include an option in the platform for students to verify the condition of materials before making an exchange, such as detailed photos, accurate descriptions, or even the possibility of physical inspection at a safe location within the university.|
 |PAS8|Students are not always aware of new materials available and may miss opportunities to purchase or exchange.|Manually checking the catalog from time to time or relying on notifications in social media groups, which does not guarantee a quick response.|The app will include personalized notifications that alert students when new materials match their interests or needs.|
-|PAS9|.|.|.|
+|PAS9|Students spend a lot of time searching for the exact materials they need.|Asking peers or checking multiple groups on social networks, which can be inefficient.|The app will have a search engine with filters by category, price and availability, allowing to find materials quickly and easily.|
 |PAS10|.|.|.|
 |PAS11|.|.|.|
 |PAS12|.|.|.|
