@@ -32,7 +32,8 @@ The proposed solution is a mobile platform designed to facilitate the buying, se
 
 --- 
 # Context Canvas
-- You  have  to provide a Context  Canvas for  the  selected problem. “The content of the CCis specified in class/slides/book.
+
+![Canvas de Modelo de Negocio Tabla para estrategia planeación negocio pastel moderno](https://github.com/user-attachments/assets/b834e745-f6e9-4070-9906-20a4c0ca8715)
 
 
 --- 
