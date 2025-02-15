@@ -25,8 +25,9 @@ The proposed solution is a mobile platform designed to facilitate the buying, se
 |PAS7|The lack of transparency and control over the condition of exchanged materials can lead to distrust between students.|Rely on seller descriptions in non-specialized platforms, without proper verification of material condition.|Include an option in the platform for students to verify the condition of materials before making an exchange, such as detailed photos, accurate descriptions, or even the possibility of physical inspection at a safe location within the university.|
 |PAS8|Students are not always aware of new materials available and may miss opportunities to purchase or exchange.|Manually checking the catalog from time to time or relying on notifications in social media groups, which does not guarantee a quick response.|The app will include personalized notifications that alert students when new materials match their interests or needs.|
 |PAS9|Students spend a lot of time searching for the exact materials they need.|Asking peers or checking multiple groups on social networks, which can be inefficient.|The app will have a search engine with filters by category, price and availability, allowing to find materials quickly and easily.|
-|PAS10|.|.|.|
-|PAS11|.|.|.|
+|PAS10|Students hesitate to exchange materials due to concerns about fairness in trade value.|Use external apps like marketplace platforms to estimate second-hand prices, which may not reflect university-specific demand.|Integrate a fair-trade value estimator within the app that suggests fair prices based on past transactions, material condition, and relevance to courses.|  
+|PAS11|Many students do not complete transactions due to lack of clear communication or slow response times.|Use third-party messaging apps, which can lead to delays, missed messages, or unorganized conversations.|Implement an in-app chat system with quick response templates, auto-reminders, and message status indicators to streamline communication and prevent deal cancellations.|  
+
 |PAS12|.|.|.|
 
 
