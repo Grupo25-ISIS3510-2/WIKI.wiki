@@ -27,7 +27,7 @@ The proposed solution is a mobile platform designed to facilitate the buying, se
 |PAS9|Students spend a lot of time searching for the exact materials they need.|Asking peers or checking multiple groups on social networks, which can be inefficient.|The app will have a search engine with filters by category, price and availability, allowing to find materials quickly and easily.|
 |PAS10|Students hesitate to exchange materials due to concerns about fairness in trade value.|Use external apps like marketplace platforms to estimate second-hand prices, which may not reflect university-specific demand.|Integrate a fair-trade value estimator within the app that suggests fair prices based on past transactions, material condition, and relevance to courses.|  
 |PAS11|Many students do not complete transactions due to lack of clear communication or slow response times.|Use third-party messaging apps, which can lead to delays, missed messages, or unorganized conversations.|Implement an in-app chat system with quick response templates, auto-reminders, and message status indicators to streamline communication and prevent deal cancellations.|  
-|PAS12|.|.|.|
+|PAS12|Students often struggle to transport large or heavy academic materials, such as lab equipment or art supplies, across campus.|Rely on friends or personal transportation, which is not always feasible or convenient.|Develop a smartphone app feature that uses GPS to match students needing item transport with nearby peers willing to help. The app will include instant push notifications, real-time location tracking, and an optional reward system (e.g., discounts, points, or small payments) for volunteers.|
 
 
 --- 
