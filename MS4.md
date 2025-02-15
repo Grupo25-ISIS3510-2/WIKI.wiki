@@ -52,4 +52,5 @@ The proposed solution is a mobile platform designed to facilitate the buying, se
 
 ---
 # VD Map
-- You  must  provide a  VD  Map.  It  must  display  all the 10business  questions  (previously  defined).  The data  sources  used must  be obtainable through the designed solution or must be publicly available
+![Captura de pantalla 2025-02-14 234511](https://github.com/user-attachments/assets/f102a612-69e5-418b-9687-39a3fb829630)
+
