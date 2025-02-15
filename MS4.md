@@ -9,8 +9,7 @@ The proposed solution is a mobile platform designed to facilitate the buying, se
 
 ---
 # Analytic Persona
-- You have to add 1 extra persona(It must be an analytics persona)for the problem. An analytic persona is different from a perspective user. The Persona must follow the guidelines specified on chapter 3 of the book
-
+![PersonaAnalytics](https://github.com/user-attachments/assets/c34fe1df-b8e5-4c2f-b293-f841e8d6740d)
 
 --- 
 # PAS
@@ -50,10 +49,6 @@ The proposed solution is a mobile platform designed to facilitate the buying, se
 |How do students feel about the current method for verifying items (photos, descriptions, etc) on the platform?|3|By gathering insights on the effectiveness of the current verification process, this question helps identify whether new verification methods or enhancements are needed to improve trust and reliability in the platform.|
 |What patterns can we observe from the transactions to predict peak demand periods for academic materials?|4|This question uses transaction data to predict trends, helping the business optimize inventory management, marketing strategies, and feature updates. It can drive decisions around promotions or highlighting materials that are more in demand at certain times.|
 |How does the implementation of the faculty filter affect the average search time for users in the application and improve their perception of ease of use?|5|This question is designed to assess the impact of the faculty filter on the overall user experience and technical performance of the application. By analyzing search time reductions, it provides insights into the efficiency of the feature, while feedback on ease of use highlights its contribution to user satisfaction. This dual focus ensures the feature meets both functional and experiential goals, making it a key element in enhancing the usability and relevance of the platform for students.|
----
-# Persona Analytics
-
-![PersonaAnalytics](https://github.com/user-attachments/assets/c34fe1df-b8e5-4c2f-b293-f841e8d6740d)
 
 ---
 # VD Map
