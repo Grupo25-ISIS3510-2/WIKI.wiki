@@ -1,4 +1,4 @@
-# Selected Problem - Proposed Solution, Revenue Model - Value Proposal
+# Selected Problem - Proposed Solution - Revenue Model - Value Proposal
 
 
 ---
