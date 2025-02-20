@@ -45,8 +45,8 @@
 # FS Functional Scenarios
 |#  |User Action|System Response|Execution Contex|
 |---|-----------|---------------|----------------|
-|1  |.|.|.|
-|2  |.|.|.|
+|1  |The user searches for a calculator in the app’s search section and selects the listing that fits their needs.|The app displays detailed information about the calculator, its availability, and the seller’s location. It also provides a purchase button for the user to proceed.|The user is in the university library, where they are studying for an upcoming exam. The user has an internet connection and is ready to complete the purchase.|
+|2  |The user lists their used textbooks for exchange in the app, searching for available lab coats in return.|The app shows a list of available lab coats posted by other users. The user can initiate a message with potential trade partners and confirm the terms of the exchange.|The user is at home, preparing for a new research lab course and needs a lab coat for the upcoming semester. The user has access to Wi-Fi and is actively engaging with the app.|
 |3  |.|.|.|
 |4  |.|.|.|
 |5  |.|.|.|
@@ -62,8 +62,8 @@
 # QS Quality Scenarios
 |#  |Scenario Name|Quality Attributes|App status and context|Changes in the context|System Reaction|
 |---|-------------|------------------|----------------------|----------------------|---------------|
-|1  |.|.|.|.|.|
-|2  |.|.|.|.|.|
+|1  |Lack of internet connection during material search.|Eventual connectivity, resilience.|The user searches for a calculator on the app while in a location with poor internet connectivity.|The app automatically handles the loss of connection by queuing the request. Once the internet is restored, it retries the search and updates the results without data loss.|The user is in an area with weak or no internet connection, and the app manages intermittent connectivity by saving the search query locally and completing it once the connection is re-established.|
+|2  |High memory usage when navigating the app with multiple items listed.|Performance, resilience.|The user opens the app and searches for available items while several other apps are running in the background, consuming significant memory.|The app detects that the phone is under memory pressure and minimizes memory usage by offloading some non-essential data to local storage and optimizing background processes.|The user is using the app on a phone with limited memory capacity, and the phone’s operating system is reclaiming memory from background applications to maintain performance.|
 |3  |.|.|.|.|.|
 |4  |.|.|.|.|.|
 |5  |.|.|.|.|.|
