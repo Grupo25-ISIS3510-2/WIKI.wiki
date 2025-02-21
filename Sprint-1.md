@@ -28,6 +28,9 @@
 ![411117509-8cc28f66-21d3-4a5a-93a8-b0c0d25bc1a9](https://github.com/user-attachments/assets/950c28d6-e8f3-4683-b7e6-8934cb49f427)
 ## Persona 2
 ![410237895-dabfa8f8-9a8b-44d7-be1a-ff2606637f6a](https://github.com/user-attachments/assets/44fd70a0-ba47-469a-98ed-797e8de9310c)
+## Analytic Persona
+![410237895-dabfa8f8-9a8b-44d7-be1a-ff2606637f6a](https://github.com/user-attachments/assets/9ec7390c-58c3-4d84-a537-b461d04fca85)
+
 
 ---
 # XY Empathy Maps
