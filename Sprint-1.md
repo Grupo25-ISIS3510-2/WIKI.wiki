@@ -28,6 +28,8 @@
 ![411117509-8cc28f66-21d3-4a5a-93a8-b0c0d25bc1a9](https://github.com/user-attachments/assets/950c28d6-e8f3-4683-b7e6-8934cb49f427)
 ## Persona 2
 ![410237895-dabfa8f8-9a8b-44d7-be1a-ff2606637f6a](https://github.com/user-attachments/assets/44fd70a0-ba47-469a-98ed-797e8de9310c)
+## Persona3
+![Juan Rodriguez](https://github.com/user-attachments/assets/0e736b88-d693-4d0e-9671-e629663ab23a)
 ## Analytic Persona
 ![PersonaAnalytics](https://github.com/user-attachments/assets/c34fe1df-b8e5-4c2f-b293-f841e8d6740d)
 
