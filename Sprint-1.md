@@ -35,7 +35,7 @@
 |Question|Type|Justification|
 |----------------|------------------|-------|
 |How many users complete an exchange or purchase after browsing the catalog and how many abandon without taking any action?|1|This question is based on the analysis of application usage data specifically on browsing and conversion metrics. Which allows you to track how users interact with the app and at what point they decide to continue or abandon the process.|
-||1||
+|How long do users spend on the app before completing a purchase or exchange?|1|This question is based on app telemetry as it analyzes interaction data and time spent by users on the platform, allowing us to understand user behavior and optimize the purchase/exchange flow if excessive times or blockages are detected in the process.|
 |Do learners find the process of posting a material for sale or exchange intuitive, or do they abandon before completing it?|2|Focuses on usability and user experience by identifying potential issues in the interface or publishing flow. This helps to improve the app so that users complete more publications smoothly.|
 |What are the main difficulties users face when searching for specific materials in the app?|2|It allows to evaluate if the search for materials is efficient or if users have problems finding what they need. This helps to optimize filters, categories or the search function thus improving the user experience.|
 |What criteria do students use to trust a seller within the platform?|2|This question helps improve the user experience by understanding how to build trust in the platform. If students are looking for validations such as grades, identity verifications, or feedback from other users, the app can implement these mechanisms to optimize interaction.|
