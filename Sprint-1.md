@@ -63,6 +63,7 @@ By addressing these challenges and implementing a structured digital marketplace
 ---
 # Context Canvas
 
+![413495011-b834e745-f6e9-4070-9906-20a4c0ca8715](https://github.com/user-attachments/assets/1e3225d2-bd7f-4928-83c0-ef4b49864301)
 
 ---
 # XZ Personas
