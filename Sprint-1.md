@@ -98,7 +98,7 @@ By addressing these challenges and implementing a structured digital marketplace
 |What patterns can we observe from the transactions to predict peak demand periods for academic materials?|4|This question uses transaction data to predict trends, helping the business optimize inventory management, marketing strategies, and feature updates. It can drive decisions around promotions or highlighting materials that are more in demand at certain times.|
 ||4||
 |How does the implementation of the faculty filter affect the average search time for users in the application and improve their perception of ease of use?|5|This question is designed to assess the impact of the faculty filter on the overall user experience and technical performance of the application. By analyzing search time reductions, it provides insights into the efficiency of the feature, while feedback on ease of use highlights its contribution to user satisfaction. This dual focus ensures the feature meets both functional and experiential goals, making it a key element in enhancing the usability and relevance of the platform for students.|
-||5||
+|How does the integration of a recommendation system based on past user searches and purchases impact engagement, user retention, and transaction rates?|5|This question assesses the effectiveness of an AI-powered recommendation system in improving the overall user experience and business performance. By analyzing how personalized suggestions influence search efficiency and conversion rates, the platform can optimize its algorithm to enhance usability and increase student participation.|
 
 ---
 # VD Map
