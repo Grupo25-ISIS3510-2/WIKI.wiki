@@ -77,8 +77,14 @@ By addressing these challenges and implementing a structured digital marketplace
 ![PersonaAnalytics](https://github.com/user-attachments/assets/c34fe1df-b8e5-4c2f-b293-f841e8d6740d)
 
 
+
 ---
 # XY Empathy Maps
+![image](https://github.com/user-attachments/assets/465817f0-817d-4dfd-a330-e650e103cee2)
+![image](https://github.com/user-attachments/assets/ddf97c5a-8b5a-4c46-bf03-d898d4f54944)
+![image](https://github.com/user-attachments/assets/6fbe3cd0-6182-49de-a10c-095dda5807dc)
+![image](https://github.com/user-attachments/assets/20bef8e4-d296-4e23-aa26-2c8be302f4d1)
+
 
 
 ---
