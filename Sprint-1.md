@@ -145,4 +145,8 @@ By addressing these challenges and implementing a structured digital marketplace
 |11 |Ensuring Accessibility for Visually Impaired Users|Accessibility, Usability|A user with visual impairments accesses the app using a screen reader.|The user navigates the app but struggles with poorly labeled buttons or missing alternative text for images.|The app ensures full compatibility with screen readers by providing proper labeling for all interactive elements, alternative text for images, and voice-guided navigation support.|
 |12 |Minimizing Battery Consumption During Prolonged Use|Performance, Energy Efficiency|A user browses the app for an extended period, frequently switching between pages and viewing multiple images.|The device's battery level drops significantly, and high energy consumption could lead to the app being force-closed by the system.|The app reduces unnecessary background processes, optimizes image rendering, and implements a low-power mode to extend battery life while maintaining usability.|
 
+---
+# Ethics component
+
+
 
