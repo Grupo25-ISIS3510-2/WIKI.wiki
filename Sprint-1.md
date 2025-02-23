@@ -148,5 +148,5 @@ By addressing these challenges and implementing a structured digital marketplace
 ---
 # Ethics component
 
-
+[Ethics Video](https://youtu.be/oTlwPxLEN3o)
 
