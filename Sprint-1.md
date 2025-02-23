@@ -108,7 +108,7 @@ By addressing these challenges and implementing a structured digital marketplace
 
 ---
 # VD Map
-
+![VD MAP](https://github.com/user-attachments/assets/9d0b5715-5a6e-460b-8cd7-809c0d0733ef)
 
 ---
 # FS Functional Scenarios
