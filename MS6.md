@@ -5,7 +5,8 @@ The core value of this solution is to create an efficient, secure, student-centr
 - **Reduced financial burden**: By facilitating second-hand sales and barter transactions, students can access academic materials at lower costs.
 - **Increased trust and security in transactions**: The platform integrates user verification, a reputation system, and direct communication tools, reducing the risks associated with informal transactions.
 - **Sustainability and waste reduction**: By encouraging the reuse and redistribution of academic materials, the platform promotes an eco-friendly and cost-effective approach to resource management within universities.
-- **Personalized Recommendations**: The platform suggests relevant academic materials based on students' interests and previous searches, improving user experience and efficiency in finding the necessary resources. - **Interactive Campus Map**: A location-based feature allows students to see the real-time position and the place where both parties agreed, making it easier to find meeting points within the university.
+- **Personalized Recommendations**: The platform suggests relevant academic materials based on students' interests and previous searches, improving user experience and efficiency in finding the necessary resources. 
+- **Interactive Campus Map**: A location-based feature allows students to see the real-time position and the place where both parties agreed, making it easier to find meeting points within the university.
 
 By addressing these challenges and implementing a structured digital marketplace, this platform will significantly improve the way students acquire, exchange, and manage their academic materials.
 
