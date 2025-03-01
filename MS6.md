@@ -86,7 +86,7 @@ Main features of the prototype:
 
 This prototype allows the user experience to be evaluated and improved before final development, guaranteeing an intuitive and accessible application.
 
-[Link to Figma](https://www.figma.com/design/qMYyoytO0ycCNCnW0VwAtR?node-id=0-1)
+[Link to Figma](https://www.figma.com/proto/qMYyoytO0ycCNCnW0VwAtR/Mockup-MarketAndes?node-id=2-2&p=f&t=Z4scNSwX6ZNXuIPE-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A2&show-proto-sidebar=1)
 
 ---
 # Navigational Patterns
