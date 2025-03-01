@@ -56,33 +56,25 @@ Main features of the prototype:
 
 1. Structure and Navigation:
 
-* Design based on a clear and minimalist interface.
-
-* Side menus and bottom navigation for quick access to essential functions.
-
-* Product classification according to faculties and categories.
+> * Design based on a clear and minimalist interface.
+> * Side menus and bottom navigation for quick access to essential functions.
+> * Product classification according to faculties and categories.
 
 2. Visual Elements and Consistency
 
-* Use of a blue, white and yellow color palette for visual coherence.
-
-* Poppins and Anton fonts, combining modernity and readability.
-
-* Coolicons icons, making it easier to understand functions.
+> * Use of a blue, white and yellow color palette for visual coherence.
+> * Poppins and Anton fonts, combining modernity and readability.
+> * Coolicons icons, making it easier to understand functions.
 
 3. User Experience (UX)
 
-* Login and registration screens with simplified flows.
+> * Login and registration screens with simplified flows.
+> * Product section with detailed information and purchase, sale and exchange options.
+> * History system to track previous transactions.
 
-* Product section with detailed information and purchase, sale and exchange options.
-
-* History system to track previous transactions.
-
- 4. Interactivity and Prototyping
-
-* Simulation of actions such as purchasing and consulting products.
-
-* Representation of drop-down menus and functional buttons.
+4. Interactivity and Prototyping
+> * Simulation of actions such as purchasing and consulting products.
+> * Representation of drop-down menus and functional buttons.
 
 This prototype allows the user experience to be evaluated and improved before final development, guaranteeing an intuitive and accessible application.
 
@@ -94,44 +86,43 @@ This prototype allows the user experience to be evaluated and improved before fi
 The MarketAndes prototype employs several navigation patterns to ensure an intuitive and accessible experience. Based on the layout structure, the main patterns used are:
 
 1. Bottom Navigation Bar
+> A fixed menu at the bottom of the screen allows quick access to the main sections.
 
-   A fixed menu at the bottom of the screen allows quick access to the main sections.
+> It includes representative icons to improve usability without the need for additional text.
 
-   It includes representative icons to improve usability without the need for additional text.
-
-   It is an effective pattern for mobile applications, as it facilitates navigation with the thumb.
+>    It is an effective pattern for mobile applications, as it facilitates navigation with the thumb.
 
 2. Drop-down Side Menu (Navigation Drawer)
 
-   It is accessed through a "hamburger" icon at the top left.
+>    It is accessed through a "hamburger" icon at the top left.
 
-   It contains secondary options such as "My Profile", "My Posts" and "My Purchases".
+>    It contains secondary options such as "My Profile", "My Posts" and "My Purchases".
 
-   Useful to keep the interface clean and offer more options without overloading the main screen.
+>    Useful to keep the interface clean and offer more options without overloading the main screen.
 
 3. Card and Category Navigation
 
-   Products are organized in visual cards with images and prices.
+>    Products are organized in visual cards with images and prices.
 
-   Sections like “Faculties” and “Preferences” allow products to be filtered based on user interests.
+>    Sections like “Faculties” and “Preferences” allow products to be filtered based on user interests.
 
-   This pattern improves browsing and makes purchasing decisions easier.
+>    This pattern improves browsing and makes purchasing decisions easier.
 
 4. Linear Registration and Login Flow
 
-   The onboarding experience follows a step-by-step flow.
+>   The onboarding experience follows a step-by-step flow.
 
-   "Continue” buttons are used to guide the user through setting up their profile.
+>    "Continue” buttons are used to guide the user through setting up their profile.
 
-   It reduces friction in the onboarding process for new users.
+>    It reduces friction in the onboarding process for new users.
 
 5. Contextual Navigation
 
-   Within each product there are purchase and seller contact options.
+>    Within each product there are purchase and seller contact options.
 
-   Action buttons (CTAs) are well placed to facilitate interaction.
+>    Action buttons (CTAs) are well placed to facilitate interaction.
 
-   This allows navigation to adapt based on the user’s task on each screen.
+>    This allows navigation to adapt based on the user’s task on each screen.
 
 These patterns combined make MarketAndes an efficient navigation, balancing accessibility and functionality.
 
