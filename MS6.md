@@ -91,7 +91,7 @@ The MarketAndes prototype employs several navigation patterns to ensure an intui
 
 > It includes representative icons to improve usability without the need for additional text.
 
->    It is an effective pattern for mobile applications, as it facilitates navigation with the thumb.
+> It is an effective pattern for mobile applications, as it facilitates navigation with the thumb.
 
 2. Drop-down Side Menu (Navigation Drawer)
 
