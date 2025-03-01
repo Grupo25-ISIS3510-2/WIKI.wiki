@@ -91,3 +91,47 @@ This prototype allows the user experience to be evaluated and improved before fi
 ---
 # Navigational Patterns
 
+The MarketAndes prototype employs several navigation patterns to ensure an intuitive and accessible experience. Based on the layout structure, the main patterns used are:
+
+1. Bottom Navigation Bar
+
+   A fixed menu at the bottom of the screen allows quick access to the main sections.
+
+   It includes representative icons to improve usability without the need for additional text.
+
+   It is an effective pattern for mobile applications, as it facilitates navigation with the thumb.
+
+2. Drop-down Side Menu (Navigation Drawer)
+
+   It is accessed through a "hamburger" icon at the top left.
+
+   It contains secondary options such as "My Profile", "My Posts" and "My Purchases".
+
+   Useful to keep the interface clean and offer more options without overloading the main screen.
+
+3. Card and Category Navigation
+
+   Products are organized in visual cards with images and prices.
+
+   Sections like “Faculties” and “Preferences” allow products to be filtered based on user interests.
+
+   This pattern improves browsing and makes purchasing decisions easier.
+
+4. Linear Registration and Login Flow
+
+   The onboarding experience follows a step-by-step flow.
+
+   "Continue” buttons are used to guide the user through setting up their profile.
+
+   It reduces friction in the onboarding process for new users.
+
+5. Contextual Navigation
+
+   Within each product there are purchase and seller contact options.
+
+   Action buttons (CTAs) are well placed to facilitate interaction.
+
+   This allows navigation to adapt based on the user’s task on each screen.
+
+These patterns combined make MarketAndes an efficient navigation, balancing accessibility and functionality.
+
