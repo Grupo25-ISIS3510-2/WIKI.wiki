@@ -1,3 +1,7 @@
+# Link Prototype
+[Figma Prototype](https://www.figma.com/proto/qMYyoytO0ycCNCnW0VwAtR/Mockup-MarketAndes?node-id=2-2&p=f&t=Z4scNSwX6ZNXuIPE-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A2&show-proto-sidebar=1)
+
+---
 # How do the smart features help me to generate value
 
 
@@ -22,8 +26,8 @@
 
 ---
 # UI Prototype
-Link Prototype
-[Figma](https://www.figma.com/proto/qMYyoytO0ycCNCnW0VwAtR/Mockup-MarketAndes?node-id=2-2&p=f&t=Z4scNSwX6ZNXuIPE-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A2&show-proto-sidebar=1)
+![image](https://github.com/user-attachments/assets/b6826949-4c3e-4040-9cbd-c7db0f150807)
+
 
 ---
 # Navigational Patterns
