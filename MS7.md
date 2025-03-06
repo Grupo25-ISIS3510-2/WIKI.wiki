@@ -34,6 +34,10 @@ If a user tries to post an item that was previously uploaded, the application au
 * ### **Transaction tracking:**
 Users can view the status of their exchanges or purchases in real time by receiving reminders and updates on pending deliveries.
 
+## **Security**
+* ### **Verification of users with institutional email:**To ensure that only members of the university community access the platform, the app verifies the identity of users through their institutional email. This reduces the risk of fraud and ensures that transactions occur within a trusted environment.
+
+* ### **Reporting and moderation system:**Users can report suspicious posts with a single click. If a post receives multiple reports, the system automatically hides it until the moderation team reviews it.
 
 ---
 # Colour Palette
