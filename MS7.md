@@ -18,26 +18,21 @@ Intelligent features enable you to improve the user experience by automating, pr
 ---
 # How do the CAS features help me to generate value?
 ## **Connectivity**
-* ### **Seamless experience:**
-The application allows operating in environments with intermittent connectivity by temporarily storing searches and synchronizing them when Internet is available. In addition seamless communication between buyers and sellers is guaranteed thanks to real-time chat and smart notifications.
+* **Seamless experience:** The application allows operating in environments with intermittent connectivity by temporarily storing searches and synchronizing them when Internet is available. In addition seamless communication between buyers and sellers is guaranteed thanks to real-time chat and smart notifications.
 
-* ### **Efficient notifications:**
-Notification delivery is optimized to avoid interface overload and allow users to receive relevant information at the right time.
+* **Efficient notifications:** Notification delivery is optimized to avoid interface overload and allow users to receive relevant information at the right time.
 
 ## **Automation**
-* ### **Multiple request management:**
-When a user receives several offers for the same item the system sorts and prioritizes the requests by displaying the most relevant ones first (e.g. by order of arrival), allowing efficient management without saturating the user.
+* **Multiple request management:** When a user receives several offers for the same item the system sorts and prioritizes the requests by displaying the most relevant ones first (e.g. by order of arrival), allowing efficient management without saturating the user.
 
-* ### **Prevention of duplicate postings:**
-If a user tries to post an item that was previously uploaded, the application automatically detects the possible duplication and warns the user.
+* **Prevention of duplicate postings:** If a user tries to post an item that was previously uploaded, the application automatically detects the possible duplication and warns the user.
 
-* ### **Transaction tracking:**
-Users can view the status of their exchanges or purchases in real time by receiving reminders and updates on pending deliveries.
+* **Transaction tracking:** Users can view the status of their exchanges or purchases in real time by receiving reminders and updates on pending deliveries.
 
 ## **Security**
-* ### **Verification of users with institutional email:**To ensure that only members of the university community access the platform, the app verifies the identity of users through their institutional email. This reduces the risk of fraud and ensures that transactions occur within a trusted environment.
+* **Verification of users with institutional email:** To ensure that only members of the university community access the platform, the app verifies the identity of users through their institutional email. This reduces the risk of fraud and ensures that transactions occur within a trusted environment.
 
-* ### **Reporting and moderation system:**Users can report suspicious posts with a single click. If a post receives multiple reports, the system automatically hides it until the moderation team reviews it.
+* **Reporting and moderation system:** Users can report suspicious posts with a single click. If a post receives multiple reports, the system automatically hides it until the moderation team reviews it.
 
 ---
 # Colour Palette
