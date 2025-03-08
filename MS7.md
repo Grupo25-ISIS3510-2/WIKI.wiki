@@ -62,7 +62,7 @@ These colors support the primary palette, offering contrast and maintaining a cl
 This color combination creates an optimal balance between **seriousness and dynamism**, ensuring that MarketAndes is both **professional and engaging** while maintaining high usability and accessibility through **strong contrast ratios**.  
 
 - [Color palette](https://coolors.co/palette/00296b-003f88-00509d-fdc500-ffd500)
-
+#
 ![image](https://github.com/user-attachments/assets/bdc24197-24fa-4a6c-86fe-22b14a9548a8)
 
 
