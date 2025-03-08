@@ -65,7 +65,28 @@ This color combination creates an optimal balance between **seriousness and dyna
 
 
 ---
-# Fonts
+# Fonts  
+
+The typography selection for MarketAndes has been made to ensure **clarity, readability, and strong visual hierarchy**. The chosen fonts provide a balance between **modern aesthetics and high accessibility**, reinforcing the platform's professional and dynamic identity.  
+
+## **Primary Font (Headlines & Titles)**  
+- **Anton**  
+  - A bold and eye-catching **sans-serif typeface**, originally inspired by traditional advertising fonts.  
+  - **Used for:** Main titles, headers, and call-to-action elements to **maximize visibility and impact**.  
+  - **Purpose:** Creates a strong presence, making key elements stand out and improving navigation clarity.  
+
+## **Secondary Font (Body Text & General Content)**  
+- **Poppins**  
+  - A **geometric sans-serif typeface** that offers a **clean, modern, and highly readable design**.  
+  - **Used for:** Paragraphs, buttons, forms, labels, and general content to maintain readability.  
+  - **Purpose:** Ensures a smooth reading experience across all sections of the platform while complementing the bold headlines.  
+
+## **Font Combination & Visual Balance**  
+- **Contrast & Readability:** The combination of **Anton for impactful titles** and **Poppins for body text** enhances visual hierarchy, making the interface intuitive and easy to scan.  
+- **Professional & Modern Identity:** This pairing maintains a **strong yet welcoming** aesthetic, suitable for a university marketplace environment.  
+
+By structuring typography in this way, MarketAndes achieves a **well-balanced, user-friendly interface** that enhances both **usability and brand consistency**.  
+
 ![image](https://github.com/user-attachments/assets/61bb9d54-480b-472f-b01c-54f5f5e32746)
 
 
