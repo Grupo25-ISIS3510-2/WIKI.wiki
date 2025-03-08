@@ -115,6 +115,35 @@ The choice of coolicons for MarketAndes reinforces an intuitive and aesthetic us
 
 ---
 # UI Prototype
+
+The MarketAndes UI prototype is a visual and functional representation of the app design. It aims to simulate the user experience before final development, ensuring intuitive and efficient navigation.
+
+Main features of the prototype:
+
+1. Structure and Navigation:
+
+> * Design based on a clear and minimalist interface.
+> * Side menus and bottom navigation for quick access to essential functions.
+> * Product classification according to faculties and categories.
+
+2. Visual Elements and Consistency
+
+> * Use of a blue, white and yellow color palette for visual coherence.
+> * Poppins and Anton fonts, combining modernity and readability.
+> * Coolicons icons, making it easier to understand functions.
+
+3. User Experience (UX)
+
+> * Login and registration screens with simplified flows.
+> * Product section with detailed information and purchase, sale and exchange options.
+> * History system to track previous transactions.
+
+4. Interactivity and Prototyping
+> * Simulation of actions such as purchasing and consulting products.
+> * Representation of drop-down menus and functional buttons.
+
+This prototype allows the user experience to be evaluated and improved before final development, guaranteeing an intuitive and accessible application.
+
 ![image](https://github.com/user-attachments/assets/b6826949-4c3e-4040-9cbd-c7db0f150807)
 
 
