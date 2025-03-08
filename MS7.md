@@ -92,6 +92,19 @@ By structuring typography in this way, MarketAndes achieves a **well-balanced, u
 
 ---
 # Icons & Images
+For the design of MarketAndes, the coolicons icon collection, created by Kryston Schwarze, was chosen. This library offers more than 1,320 carefully designed icons, focused on simplicity and consistency, ideal for web and mobile applications. 
+
+Key features of coolicons:
+
+* Available styles: It includes three versatile styles: Linear, Duotone and Duocolor, allowing a coherent adaptation with the visual identity of the platform.
+
+* Customization: The icons are designed in Figma, making it easy to modify attributes such as line thickness and corner radii, ensuring harmonious integration with the overall design.
+
+* Visual consistency: Each icon follows a 24x24 pixel grid, guaranteeing uniformity and precise alignment throughout the interface.
+
+The choice of coolicons for MarketAndes reinforces an intuitive and aesthetic user experience, aligned with the values ​​of trust and dynamism that the platform seeks to convey.
+- [Coolicons](https://coolicons.cool/)
+
 ![image](https://github.com/user-attachments/assets/52a6f1ba-cf99-4837-9ba2-e8c37a073c89)
 
 
