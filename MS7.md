@@ -35,7 +35,32 @@ Intelligent features enable you to improve the user experience by automating, pr
 * **Reporting and moderation system:** Users can report suspicious posts with a single click. If a post receives multiple reports, the system automatically hides it until the moderation team reviews it.
 
 ---
-# Colour Palette
+# Colour Palette  
+
+MarketAndes' color palette has been carefully selected to align with the platform's purpose, ensuring a balance between **trust, professionalism, and engagement**. The chosen colors serve both **psychological and functional** roles, improving user experience, accessibility, and visual appeal.  
+
+## **Primary Colors**  
+These are the dominant colors in the interface, establishing the app’s identity and reinforcing key psychological associations:  
+
+- **Dark Blue (#00296B), Deep Blue (#003F88), and Medium Blue (#00509D):**  
+  - Symbolize **trust, reliability, and professionalism**, making them ideal for a marketplace where users engage in transactions.  
+  - Provide a sense of **security**, helping build user confidence when buying and selling.  
+  - Enhance readability when used in text and interface elements like buttons and headers.  
+
+- **Vibrant Yellow (#FDC500) and Bright Yellow (#FFD500):**  
+  - Represent **energy, attention, and urgency**, guiding users toward important actions.  
+  - Improve **visibility and accessibility**, ensuring key elements like the "Buy" button stand out.  
+  - Add a sense of **dynamism**, making the platform feel engaging and intuitive.  
+
+## **Secondary Colors**  
+These colors support the primary palette, offering contrast and maintaining a clean and structured design:  
+
+- **Soft Gray (#FAFAFA):** Used as the **main background color** to provide a neutral, minimalistic feel that enhances readability.  
+- **Pure White (#FFFFFF):** Applied to **cards, clickable areas, and key UI elements** to differentiate sections and maintain a clean look.  
+- **Light Gray (#F5F5F5):** Helps subtly separate sections and create depth without overwhelming the primary color scheme.  
+
+This color combination creates an optimal balance between **seriousness and dynamism**, ensuring that MarketAndes is both **professional and engaging** while maintaining high usability and accessibility through **strong contrast ratios**.  
+
 ![image](https://github.com/user-attachments/assets/bdc24197-24fa-4a6c-86fe-22b14a9548a8)
 
 
