@@ -144,6 +144,7 @@ Main features of the prototype:
 
 This prototype allows the user experience to be evaluated and improved before final development, guaranteeing an intuitive and accessible application.
 
+
 ![image](https://github.com/user-attachments/assets/b6826949-4c3e-4040-9cbd-c7db0f150807)
 
 
