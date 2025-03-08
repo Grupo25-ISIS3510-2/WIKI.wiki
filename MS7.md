@@ -61,6 +61,8 @@ These colors support the primary palette, offering contrast and maintaining a cl
 
 This color combination creates an optimal balance between **seriousness and dynamism**, ensuring that MarketAndes is both **professional and engaging** while maintaining high usability and accessibility through **strong contrast ratios**.  
 
+- [Color palette](https://coolors.co/palette/00296b-003f88-00509d-fdc500-ffd500)
+
 ![image](https://github.com/user-attachments/assets/bdc24197-24fa-4a6c-86fe-22b14a9548a8)
 
 
@@ -85,7 +87,10 @@ The typography selection for MarketAndes has been made to ensure **clarity, read
 - **Contrast & Readability:** The combination of **Anton for impactful titles** and **Poppins for body text** enhances visual hierarchy, making the interface intuitive and easy to scan.  
 - **Professional & Modern Identity:** This pairing maintains a **strong yet welcoming** aesthetic, suitable for a university marketplace environment.  
 
-By structuring typography in this way, MarketAndes achieves a **well-balanced, user-friendly interface** that enhances both **usability and brand consistency**.  
+By structuring typography in this way, MarketAndes achieves a **well-balanced, user-friendly interface** that enhances both **usability and brand consistency**.
+
+- [Poppins](https://fonts.google.com/specimen/Poppins)
+- [Anton](https://fonts.google.com/specimen/Anton)  
 
 ![image](https://github.com/user-attachments/assets/61bb9d54-480b-472f-b01c-54f5f5e32746)
 
