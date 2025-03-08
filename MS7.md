@@ -110,7 +110,7 @@ Key features of coolicons:
 The choice of coolicons for MarketAndes reinforces an intuitive and aesthetic user experience, aligned with the values ​​of trust and dynamism that the platform seeks to convey.
 - [Coolicons](https://coolicons.cool/)
 
-![image](https://github.com/user-attachments/assets/52a6f1ba-cf99-4837-9ba2-e8c37a073c89)
+#![image](https://github.com/user-attachments/assets/52a6f1ba-cf99-4837-9ba2-e8c37a073c89)
 
 
 ---
