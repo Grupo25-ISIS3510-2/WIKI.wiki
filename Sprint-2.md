@@ -1,6 +1,15 @@
-# Business questions
+# Business Questions
 
 ---
 
-# Analytics  pipeline
+# Analytics Pipeline
 
+---
+
+# Architectural Design
+
+---
+
+# List of Implementedfeatures
+
+---
