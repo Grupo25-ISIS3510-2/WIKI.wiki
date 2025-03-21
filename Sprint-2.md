@@ -24,7 +24,7 @@ This section highlights how many times specific events were triggered:
 - `first_open` (**6 times**): tracks users who opened the app for the first time.
 These metrics help track the user journey from their initial interaction with the app, as well as measure engagement and frequency of use.
 ### Users by Country
-In this case, the data shows active users located in **Colombia** (6 users). While this is a small sample, it becomes increasingly relevant as the app scales to different regions. It can guide localization, marketing efforts, and even the availability of products or features tailored to specific countries.
+In this case, the data shows active users located in **Colombia** (6 users). It can guide localization, marketing efforts, and even the availability of products or features.
 ### Active Users by Device Model
 This metric reveals which device models users are using to access the app (e.g., **One Fusion+** and **SM-G996U**). While not critical at an early stage, this information becomes important as the user base grows, helping ensure compatibility and optimize performance on the most popular devices.
 
