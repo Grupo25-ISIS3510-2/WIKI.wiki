@@ -17,8 +17,8 @@ How can user behavior data from the platform be leveraged to create partnerships
 # Architectural Design
 | Architectural Design | Image | App |
 |--|--|--|
-| Class diagram |  | Kotlin |
-| Component Diagram |  | Kotlin |
+| Class diagram | ![Image](https://github.com/user-attachments/assets/d43f24b1-4220-4963-bd62-a1e6224945eb)| Kotlin |
+| Component Diagram | ![Image](https://github.com/user-attachments/assets/468aba2e-9330-4951-8e15-97a032eed303) | Kotlin |
 | Deployment Diagram |  | Kotlin |
 | Class diagram |  | Flutter |
 | Component Diagram |  | Flutter |
