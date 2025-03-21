@@ -15,11 +15,24 @@ How can user behavior data from the platform be leveraged to create partnerships
 
 ---
 # Architectural Design
-
+| Architectural Design | Image | App |
+|--|--|--|
+| Class diagram |  | Kotlin |
+| Component Diagram |  | Kotlin |
+| Deployment Diagram |  | Kotlin |
+| Class diagram |  | Flutter |
+| Component Diagram |  | Flutter |
+| Deployment Diagram |  | Flutter |
 
 
 ---
-# List of Implementedfeatures
-
-
+# List of implemented features
+|Implemented Feature | Justification |
+|--|--|
+|a. 1 functionality that uses at least one sensor in the phone.|GPS de tiendas|
+|b. 1 functionality that answers type 2 questions.|Pantalla de compra con la calificación o comentarios del usuario|
+|c. 1 functionality that is context aware.|Chat con el vendedor para encontrar una ubacion cercana recomendada entre los vendedores|
+|d. 1 functionality that is considered smart features.|Pantalla de inicio con productos recomendados según sus preferencias|
+|e. 1 functionality that allows users authentication.|Pantalla de inicio de sesión|
+|f. 1 functionality that uses external services. (One functionality different form authentication should be connected to the backend)|Lista de productos y lista chats|
 ---
