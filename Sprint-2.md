@@ -9,7 +9,7 @@ How can user behavior data from the platform be leveraged to create partnerships
 
 ---
 # Analytics Pipeline
-[Analityc Pipeline Kotlin (PDF)](https://github.com/user-attachments/files/19395204/Resumen_de_Firebase_Sprint2.pdf)
+[Analityc Pipeline (PDF)](https://github.com/user-attachments/files/19395204/Resumen_de_Firebase_Sprint2.pdf)
 ###  User Activity Over Time
 This graph displays how user activity has evolved within the app between **March 1st and March 21st, 2025**. It presents data across daily, weekly, and 30-day intervals, allowing for the identification of usage trends, activity peaks, or moments of low interaction. This visualization is especially useful for evaluating the impact of new features, communication campaigns, or technical issues that may have influenced user engagement.
 ###  Active Users by App Version
