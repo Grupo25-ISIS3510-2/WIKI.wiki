@@ -10,6 +10,23 @@ How can user behavior data from the platform be leveraged to create partnerships
 ---
 # Analytics Pipeline
 [Analityc Pipeline Kotlin (PDF)](https://github.com/user-attachments/files/19395204/Resumen_de_Firebase_Sprint2.pdf)
+###  User Activity Over Time
+This graph displays how user activity has evolved within the app between **March 1st and March 21st, 2025**. It presents data across daily, weekly, and 30-day intervals, allowing for the identification of usage trends, activity peaks, or moments of low interaction. This visualization is especially useful for evaluating the impact of new features, communication campaigns, or technical issues that may have influenced user engagement.
+###  Active Users by App Version
+This section breaks down user activity by the specific version of the app in use. It is particularly important when new updates are released or bugs are fixed, as it helps determine whether users are migrating to newer versions and how this affects overall performance. It also helps identify if a specific version has lower retention or usability issues.
+###  Page Views by Screen Title and Class
+This chart shows how many times different screens within the app have been viewed. For example, `MainActivity` recorded **380 views**, while `PreviewActivity` had only **11**. This information is valuable for understanding user navigation, identifying the most and least accessed areas of the app, and assessing whether the user flow is effectively designed.
+### Event Counts by Event Name
+This section highlights how many times specific events were triggered:
+- `screen_view` (**391 times**): indicates screen views.
+- `user_engagement` (**78 times**): shows active interaction with the app during a session.
+- `session_start` (**47 times**): reflects how many times sessions were initiated.
+- `first_open` (**6 times**): tracks users who opened the app for the first time.
+These metrics help track the user journey from their initial interaction with the app, as well as measure engagement and frequency of use.
+### Users by Country
+In this case, the data shows active users located in **Colombia** (6 users). While this is a small sample, it becomes increasingly relevant as the app scales to different regions. It can guide localization, marketing efforts, and even the availability of products or features tailored to specific countries.
+### Active Users by Device Model
+This metric reveals which device models users are using to access the app (e.g., **One Fusion+** and **SM-G996U**). While not critical at an early stage, this information becomes important as the user base grows, helping ensure compatibility and optimize performance on the most popular devices.
 
 
 
