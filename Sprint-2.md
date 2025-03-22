@@ -37,7 +37,7 @@ This metric reveals which device models users are using to access the app (e.g.,
 | Class diagram | ![Image](https://github.com/user-attachments/assets/d43f24b1-4220-4963-bd62-a1e6224945eb)| Kotlin |
 | Component Diagram | ![Image](https://github.com/user-attachments/assets/468aba2e-9330-4951-8e15-97a032eed303) | Kotlin |
 | Deployment Diagram | ![DiagramaComponentes](https://github.com/user-attachments/assets/2ce573fe-b7fa-408d-b42e-c5061ed6f8a8) | Kotlin |
-| Class diagram |  | Flutter |
+| Class diagram |![image](https://github.com/user-attachments/assets/59db87ae-82a0-4ea9-a7ad-3e0b81ab90d9)| Flutter |
 | Component Diagram |![image](https://github.com/user-attachments/assets/0cf47d77-19f5-49c6-9d62-b53a83e45a4e)| Flutter |
 | Deployment Diagram |  | Flutter |
 
