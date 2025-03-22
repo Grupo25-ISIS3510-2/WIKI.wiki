@@ -9,7 +9,7 @@ How can user behavior data from the platform be leveraged to create partnerships
 Do learners find the process of posting a material for sale or exchange intuitive, or do they abandon before completing it?|2|Focuses on usability and user experience by identifying potential issues in the interface or publishing flow. This helps to improve the app so that users complete more publications smoothly.| Flutter
 How long do users spend on the app before completing a purchase or exchange?|1|This question is based on app telemetry as it analyzes interaction data and time spent by users on the platform, allowing us to understand user behavior and optimize the purchase/exchange flow if excessive times or blockages are detected in the process.| Flutter
 ---
-# Analytics Pipeline
+# Analytics Pipeline Kotlin
 [Analityc Pipeline (PDF)](https://github.com/user-attachments/files/19395204/Resumen_de_Firebase_Sprint2.pdf)
 ###  User Activity Over Time
 This graph displays how user activity has evolved within the app between **March 1st and March 21st, 2025**. It presents data across daily, weekly, and 30-day intervals, allowing for the identification of usage trends, activity peaks, or moments of low interaction. This visualization is especially useful for evaluating the impact of new features, communication campaigns, or technical issues that may have influenced user engagement.
@@ -29,6 +29,31 @@ In this case, the data shows active users located in **Colombia** (6 users). It 
 ### Active Users by Device Model
 This metric reveals which device models users are using to access the app (e.g., **One Fusion+** and **SM-G996U**). While not critical at an early stage, this information becomes important as the user base grows, helping ensure compatibility and optimize performance on the most popular devices.
 
+# Analytics Pipeline Flutter
+[Analityc Pipeline (PDF)](https://github.com/user-attachments/files/19400770/reporte_completo.7.pdf)
+## Purchase Time Distribution
+- Most purchases are completed within **10 to 20 seconds**, indicating an efficient checkout process.
+- Optimization could focus on reducing times beyond **20 seconds**.
+
+## User Purchases
+- Majority of users make **1 to 2 purchases**, with few repeating more.
+- Suggest introducing **loyalty programs** to increase repeat transactions.
+
+## Purchase Time Stability
+- Consistent purchase times indicate **system stability**.
+- Further optimization could enhance performance during peak usage.
+
+## Platform Usage
+- **100% of logins come from Android**, indicating either **Android exclusivity** or **user preference**.
+- Consider developing an **iOS version** to expand the user base.
+
+## Login Frequency
+- A few devices dominate login activity, suggesting **active core users**.
+- Implement **push notifications** to re-engage inactive users.
+
+## User Ratings
+- Most ratings are **4 or 5 stars**, indicating **high satisfaction**.
+- Investigate reasons behind **lower ratings (1-3)** to improve the experience.
 
 
 ---
