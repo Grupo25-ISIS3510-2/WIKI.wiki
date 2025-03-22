@@ -45,12 +45,12 @@ This metric reveals which device models users are using to access the app (e.g.,
 
 ---
 # List of implemented features
-|Implemented Feature | Justification |
-|--|--|
-|a. 1 functionality that uses at least one sensor in the phone.|GPS de tiendas|
-|b. 1 functionality that answers type 2 questions.|Pantalla de compra con la calificación o comentarios del usuario|
-|c. 1 functionality that is context aware.|Chat con el vendedor para encontrar una ubacion cercana recomendada entre los vendedores|
-|d. 1 functionality that is considered smart features.|Pantalla de inicio con productos recomendados según sus preferencias|
-|e. 1 functionality that allows users authentication.|Pantalla de inicio de sesión|
-|f. 1 functionality that uses external services. (One functionality different form authentication should be connected to the backend)|Lista de productos y lista chats|
+| Implemented Feature | Justification |
+|--|------------------|
+| a. 1 functionality that uses at least one sensor in the phone. | GPS de tiendas para detectar la proximidad del usuario a los puntos de venta y mostrar notificaciones contextuales. |
+| b. 1 functionality that answers type 2 questions. | Pantalla de compra que muestra la calificación y comentarios de otros usuarios sobre el vendedor y el producto. |
+| c. 1 functionality that is context aware. | Chat con el vendedor que permite encontrar una ubicación cercana recomendada entre los puntos de venta más convenientes. |
+| d. 1 functionality that is considered smart features. | Pantalla de inicio que muestra productos recomendados en función de las preferencias y compras previas del usuario. |
+| e. 1 functionality that allows users authentication. | Implementación de una pantalla de inicio de sesión que permite a los usuarios registrarse y autenticarse con credenciales seguras. |
+| f. 1 functionality that uses external services. (One functionality different from authentication should be connected to the backend) | Integración con Firebase Firestore para la obtención y almacenamiento de la lista de productos en venta y la lista de chats entre usuarios. |
 ---
