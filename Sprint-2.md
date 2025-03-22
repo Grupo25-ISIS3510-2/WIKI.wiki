@@ -42,8 +42,50 @@ This metric reveals which device models users are using to access the app (e.g.,
 | Component Diagram |![image](https://github.com/user-attachments/assets/0cf47d77-19f5-49c6-9d62-b53a83e45a4e)| Flutter |
 | Deployment Diagram |  | Flutter |
 
+## Architecture and Design Patterns Flutter
 
+### Architecture Style
+MarketAndes uses a **Client-Server Architecture** with **Event-Driven Architecture** for real-time updates and notifications through Firebase. The backend follows a **Microservices Architecture** for modularity and scalability. The system is structured in **Layered Architecture** for separation of concerns.
 
+### Design Patterns
+
+#### 1. Model-View-Controller (MVC)
+- **View:** UI components (HomePage, ChatPage, AddPage).
+- **Controller:** Handles user interactions and data updates.
+- **Model:** Product and User objects from Firebase.
+
+#### 2. Singleton Pattern
+- Ensures a single instance of `AuthService` and `FirebaseService`.
+- Centralizes authentication and data handling.
+
+#### 3. Observer Pattern
+- Uses **Notifiers** to update the UI when user data changes.
+- Listens to Firebase real-time updates.
+
+#### 4. Factory Pattern
+- Creates product cards dynamically in the HomePage.
+- Simplifies product UI generation.
+
+#### 5. Builder Pattern
+- Constructs product objects from raw data in `fetchProducts()`.
+
+### Tactics
+
+#### Performance
+- Uses **Firebase Realtime Database** for low-latency updates.
+- Caching data locally to reduce API calls.
+
+#### Security
+- Firebase Authentication for secure login.
+- Token-based authentication to protect API endpoints.
+
+#### Availability
+- Real-time database replication in Firebase.
+- Automatic reconnection and data sync.
+
+#### Scalability
+- Microservices allow horizontal scaling.
+- Asynchronous updates via Firebase.
 ---
 # List of Implemented Features
 | Implemented Feature | Justification |
