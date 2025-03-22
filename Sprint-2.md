@@ -97,3 +97,6 @@ MarketAndes uses a **Client-Server Architecture** with **Event-Driven Architectu
 | e. 1 functionality that allows user authentication. | Login screen implementation enables users to register and securely authenticate their credentials. |
 | f. 1 functionality that uses external services. (One functionality different from authentication should be connected to the backend) | Integration with Firebase Firestore to retrieve and store the list of products for sale and user chat history. |
 ---
+# Ethics Video
+
+[Ethics video](https://youtu.be/6H0JLxKwLb4)
