@@ -44,13 +44,13 @@ This metric reveals which device models users are using to access the app (e.g.,
 
 
 ---
-# List of implemented features
+# List of Implemented Features
 | Implemented Feature | Justification |
 |--|------------------|
-| a. 1 functionality that uses at least one sensor in the phone. | GPS de tiendas para detectar la proximidad del usuario a los puntos de venta y mostrar notificaciones contextuales. |
-| b. 1 functionality that answers type 2 questions. | Pantalla de compra que muestra la calificación y comentarios de otros usuarios sobre el vendedor y el producto. |
-| c. 1 functionality that is context aware. | Chat con el vendedor que permite encontrar una ubicación cercana recomendada entre los puntos de venta más convenientes. |
-| d. 1 functionality that is considered smart features. | Pantalla de inicio que muestra productos recomendados en función de las preferencias y compras previas del usuario. |
-| e. 1 functionality that allows users authentication. | Implementación de una pantalla de inicio de sesión que permite a los usuarios registrarse y autenticarse con credenciales seguras. |
-| f. 1 functionality that uses external services. (One functionality different from authentication should be connected to the backend) | Integración con Firebase Firestore para la obtención y almacenamiento de la lista de productos en venta y la lista de chats entre usuarios. |
+| a. 1 functionality that uses at least one sensor in the phone. | Store GPS system detects the user's proximity to points of sale and displays contextual notifications. |
+| b. 1 functionality that answers type 2 questions. | Purchase screen displays seller ratings and user reviews to help buyers make informed decisions. |
+| c. 1 functionality that is context-aware. | Chat with the seller allows users to find a recommended meeting location based on nearby stores. |
+| d. 1 functionality that is considered a smart feature. | Home screen displays recommended products based on the user's preferences and previous purchases. |
+| e. 1 functionality that allows user authentication. | Login screen implementation enables users to register and securely authenticate their credentials. |
+| f. 1 functionality that uses external services. (One functionality different from authentication should be connected to the backend) | Integration with Firebase Firestore to retrieve and store the list of products for sale and user chat history. |
 ---
