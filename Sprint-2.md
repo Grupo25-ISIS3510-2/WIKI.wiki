@@ -91,7 +91,7 @@ MarketAndes uses a **Client-Server Architecture** with **Event-Driven Architectu
 | Implemented Feature | Justification |
 |--|------------------|
 | a. 1 functionality that uses at least one sensor in the phone. | Store GPS system detects the user's proximity to points of sale and displays contextual notifications. |
-| b. 1 functionality that answers type 2 questions. | Purchase screen displays seller ratings and user reviews to help buyers make informed decisions. |
+| b. 1 functionality that answers type 2 questions. | - Kotlin: Purchase screen displays seller ratings and user reviews to help buyers make informed decisions.<br>- Flutter: Rating screen that allows you to rate and give opinions on how your experience was during the purchasing process. |
 | c. 1 functionality that is context-aware. | Chat with the seller allows users to find a recommended meeting location based on nearby stores. |
 | d. 1 functionality that is considered a smart feature. | Home screen displays recommended products based on the user's preferences and previous purchases. |
 | e. 1 functionality that allows user authentication. | Login screen implementation enables users to register and securely authenticate their credentials. |
