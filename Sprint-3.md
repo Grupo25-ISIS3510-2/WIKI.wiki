@@ -18,5 +18,15 @@
 | **Storage Type**                 | 2.c |
 | **Stored data type**             | Key-value `<string, string>` |
 
+| **Id connectivity scenario** | 3 |
+|------------------------------|---|
+| **Event description** | The user wants to send a message via chat to a buyer or seller, but there is no internet connection. |
+| **System response** | The system will queue the message and mark it with a clock (similar to WhatsApp), waiting for the connection to be restored. |
+| **Possible Antipatterns** | 3,5,8 |
+| **Caching + Retrieving strategy** | 3 |
+| **Storage Type** | 3.b |
+| **Stored data type** | document: { senderUuid, receiverUuid, content, date } |
+
+
 
 ---
