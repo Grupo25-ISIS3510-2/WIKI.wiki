@@ -70,4 +70,9 @@ Question | Type | Justification | App
 |  | | |  |  | 
 
 
+Question | Type | Justification | App
+-- | -- | -- | --
+What interests selected by users are related to the lowest number of available products? | Type 3 - Features Analysis | This helps identify underrepresented categories and guide users or the team to create or promote content in those areas, improving the app’s offer. | The app collects each user’s interests and tags associated with products. By comparing both, we can determine which interests have low product availability and take actions to balance the content.
+
+
 ---
