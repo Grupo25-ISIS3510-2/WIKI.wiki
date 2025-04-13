@@ -9,6 +9,8 @@
 | **Storage Type**            |  |
 | **Stored data type**        | |
 
+
+
 | **Id connectivity scenario**     | 2 |
 |----------------------------------|---|
 | **Event description**            | The user is filling out the form to post a product for sale and clicks submit, but no response is received from the server due to lost connection. |
@@ -26,6 +28,39 @@
 | **Caching + Retrieving strategy** | 3 |
 | **Storage Type** | 3.b |
 | **Stored data type** | document: { senderUuid, receiverUuid, content, date } |
+
+
+| **Id connectivity scenario** | 4 |
+|------------------------------|---|
+| **Event description** | The user clicks on the "Save to Favorites" button while viewing a product detail, but there is no internet connection. |
+| **System response** | The app stores the favorite locally using Room and informs the user that the product will be added to favorites once connectivity is restored. Upon reconnection, the app syncs the data with Firestore and removes it from local storage. |
+| **Possible Antipatterns** | 3, 5, 7 |
+| **Caching + Retrieving strategy** | Write-through cache |
+| **Storage Type** | 2.a |
+| **Stored data type** | document: { productId, productName, imageUrl, timestamp } |
+
+| **Id connectivity scenario** | 5 |
+|------------------------------|---|
+| **Event description** | The user edits their profile (name, phone number, or birthdate) while offline. |
+| **System response** | The app temporarily saves the changes in SharedPreferences and informs the user that changes will be synced once internet is available. When the connection is restored, the profile is updated in Firestore. |
+| **Possible Antipatterns** | 3, 5, 7 |
+| **Caching + Retrieving strategy** | Write-behind |
+| **Storage Type** | 2.c |
+| **Stored data type** | key-value: { "user_name": "Juan Perez", "user_birthdate": "2001-10-12", "user_phone": "3211234567" } |
+
+
+| **Id connectivity scenario** | 6 |
+|------------------------------|---|
+| **Event description** | The user opens the app or navigates to the home screen to view product listings, but the device is not connected to the internet. |
+| **System response** | The app retrieves product data from the local Room database (previously cached) and displays it. When the connection is restored, it fetches updated data from Firestore and refreshes the cache. |
+| **Possible Antipatterns** | 1, 4, 6 |
+| **Caching + Retrieving strategy** | Cache-first (offline-first), then refresh from network |
+| **Storage Type** | 2.a |
+| **Stored data type** | list of documents: { productId, name, description, price, imageUrl, lastUpdated } |
+
+
+
+
 
 
 
