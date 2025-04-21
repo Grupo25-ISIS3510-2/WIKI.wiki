@@ -13,7 +13,7 @@ How many days have passed since the last interaction in each purchase-sale conve
 ---
 # Analytics Pipeline Kotlin
 ### Interactions 'Ir' MarketAndes
-![image](https://github.com/user-attachments/assets/a03a9d1c-dde2-4bd9-8703-67e9afaada58)
+![image](https://github.com/user-attachments/assets/c90ad108-6742-4aa9-bea8-39e49650bd56)
 [MarketAndesInteractions](https://uniandes-my.sharepoint.com/:u:/g/personal/d_parram2_uniandes_edu_co/EfYHQZzy1cJNpHz8dslxLJ8BILCe-PmOVxJ458v49-BuaQ?e=rD4v0J)
 
 [Analityc Pipeline (PDF)](https://github.com/user-attachments/files/19395204/Resumen_de_Firebase_Sprint2.pdf)
