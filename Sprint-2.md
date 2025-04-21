@@ -37,7 +37,8 @@ This metric reveals which device models users are using to access the app (e.g.,
 
 # Analytics Pipeline Flutter
 ![Imagen de WhatsApp 2025-04-20 a las 22 12 09_8156ce83](https://github.com/user-attachments/assets/69a3c133-a860-4192-abcf-98c3102211c8)
-[Analityc Pipeline (PDF)](https://github.com/user-attachments/files/19400770/reporte_completo.7.pdf)
+![image](https://github.com/user-attachments/assets/37ad91c9-614f-4433-8fa4-4b8266993be5)
+
 ## Purchase Time Distribution
 - Most purchases are completed within **10 to 20 seconds**, indicating an efficient checkout process.
 - Optimization could focus on reducing times beyond **20 seconds**.
