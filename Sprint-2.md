@@ -11,7 +11,9 @@ How satisfied are users with the purchasing process experience?|3|Focuses on usa
 How long do users spend on the app before completing a purchase or exchange?|1|This question is based on app telemetry as it analyzes interaction data and time spent by users on the platform, allowing us to understand user behavior and optimize the purchase/exchange flow if excessive times or blockages are detected in the process.| Flutter
 ---
 # Analytics Pipeline Kotlin
-![Imagen de WhatsApp 2025-04-20 a las 22 12 09_8156ce83](https://github.com/user-attachments/assets/69a3c133-a860-4192-abcf-98c3102211c8)
+### Interactions 'Ir' MarketAndes
+![image](https://github.com/user-attachments/assets/a03a9d1c-dde2-4bd9-8703-67e9afaada58)
+[MarketAndesInteractions](https://uniandes-my.sharepoint.com/:u:/g/personal/d_parram2_uniandes_edu_co/EfYHQZzy1cJNpHz8dslxLJ8BILCe-PmOVxJ458v49-BuaQ?e=rD4v0J)
 
 [Analityc Pipeline (PDF)](https://github.com/user-attachments/files/19395204/Resumen_de_Firebase_Sprint2.pdf)
 ###  User Activity Over Time
@@ -33,6 +35,7 @@ In this case, the data shows active users located in **Colombia** (6 users). It 
 This metric reveals which device models users are using to access the app (e.g., **One Fusion+** and **SM-G996U**). While not critical at an early stage, this information becomes important as the user base grows, helping ensure compatibility and optimize performance on the most popular devices.
 
 # Analytics Pipeline Flutter
+![Imagen de WhatsApp 2025-04-20 a las 22 12 09_8156ce83](https://github.com/user-attachments/assets/69a3c133-a860-4192-abcf-98c3102211c8)
 [Analityc Pipeline (PDF)](https://github.com/user-attachments/files/19400770/reporte_completo.7.pdf)
 ## Purchase Time Distribution
 - Most purchases are completed within **10 to 20 seconds**, indicating an efficient checkout process.
