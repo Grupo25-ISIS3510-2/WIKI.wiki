@@ -11,6 +11,8 @@ How satisfied are users with the purchasing process experience?|3|Focuses on usa
 How long do users spend on the app before completing a purchase or exchange?|1|This question is based on app telemetry as it analyzes interaction data and time spent by users on the platform, allowing us to understand user behavior and optimize the purchase/exchange flow if excessive times or blockages are detected in the process.| Flutter
 ---
 # Analytics Pipeline Kotlin
+![Imagen de WhatsApp 2025-04-20 a las 22 12 09_8156ce83](https://github.com/user-attachments/assets/69a3c133-a860-4192-abcf-98c3102211c8)
+
 [Analityc Pipeline (PDF)](https://github.com/user-attachments/files/19395204/Resumen_de_Firebase_Sprint2.pdf)
 ###  User Activity Over Time
 This graph displays how user activity has evolved within the app between **March 1st and March 21st, 2025**. It presents data across daily, weekly, and 30-day intervals, allowing for the identification of usage trends, activity peaks, or moments of low interaction. This visualization is especially useful for evaluating the impact of new features, communication campaigns, or technical issues that may have influenced user engagement.
