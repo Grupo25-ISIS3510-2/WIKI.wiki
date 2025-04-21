@@ -12,9 +12,8 @@ How long do users spend on the app before completing a purchase or exchange?|1|T
 How many days have passed since the last interaction in each purchase-sale conversation without a finalized agreement?|2|This is a type 2 question because it focuses on improving the user journey. By detecting stalled conversations, the app can trigger alerts to re-engage users, reduce drop-offs, and enhance the overall purchase experience.| Flutter
 ---
 # Analytics Pipeline Kotlin
-### Interactions 'Ir' MarketAndes
 ![image](https://github.com/user-attachments/assets/c90ad108-6742-4aa9-bea8-39e49650bd56)
-[MarketAndesInteractions](https://uniandes-my.sharepoint.com/:u:/g/personal/d_parram2_uniandes_edu_co/EfYHQZzy1cJNpHz8dslxLJ8BILCe-PmOVxJ458v49-BuaQ?e=rD4v0J)
+[MarketAndesPipeline](https://uniandes-my.sharepoint.com/:u:/g/personal/d_parram2_uniandes_edu_co/EfYHQZzy1cJNpHz8dslxLJ8BILCe-PmOVxJ458v49-BuaQ?e=rD4v0J)
 
 [Analityc Pipeline (PDF)](https://github.com/user-attachments/files/19395204/Resumen_de_Firebase_Sprint2.pdf)
 ###  User Activity Over Time
