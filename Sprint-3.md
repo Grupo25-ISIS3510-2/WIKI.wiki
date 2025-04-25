@@ -72,7 +72,8 @@ Question | Type | Justification | App
 
 | **Question** | **Type** | **Justification** | **App** |
 |--------------|----------|-------------------|---------|
-| Should we implement a functionality that suggests users to publish products in interests with currently low supply? | Type 3 | This question focuses on creating or enhancing a feature in the app. In this case, a functionality that identifies underrepresented categories and recommends them to users. This goes beyond a simple improvement in interaction; it involves modifying the app to include a strategic feature that can influence content distribution and visibility. | The app now includes a "Products to promote" section that detects categories with low supply and suggests them to users, aiming to increase visibility and diversity of the catalog. |
+| ¿Cómo influye mostrar intereses con baja oferta a los usuarios sobre la cantidad de publicaciones en esas categorías? | Type 3 | This question aims to evaluate the impact of an implemented feature that displays underrepresented categories to users. The goal is to understand whether this strategy encourages sellers to publish products in those areas, helping balance the supply across interests and improve catalog diversity. | The app includes a screen called “Products to promote” that informs sellers about interests with low product availability. This information is intended to motivate them to publish in those categories through the selling interface. |
+
 
 
 
