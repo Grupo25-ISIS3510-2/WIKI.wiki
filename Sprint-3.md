@@ -73,6 +73,7 @@ Question | Type | Justification | App
 | **Question** | **Type** | **Justification** | **App** |
 |--------------|----------|-------------------|---------|
 | ¿Cómo influye mostrar intereses con baja oferta a los usuarios sobre la cantidad de publicaciones en esas categorías? | Type 3 | This question aims to evaluate the impact of an implemented feature that displays underrepresented categories to users. The goal is to understand whether this strategy encourages sellers to publish products in those areas, helping balance the supply across interests and improve catalog diversity. | The app includes a screen called “Products to promote” that informs sellers about interests with low product availability. This information is intended to motivate them to publish in those categories through the selling interface. |
+| ¿How much do users interact with the "My Posts" feature in MarketAndes? | Type 3 |This question seeks to analyze the level of user interaction with the "My Posts" feature, evaluating metrics such as frequency of use, the number of unique users who access this section, and session duration. The information collected will determine whether this feature is perceived as useful and relevant, and whether it adds value to the overall user experience in the app. | Use the collected data to improve or redesign the feature, adjust its visibility within the navigation flow, or prioritize new features based on actual user behavior. It can also inform decisions about segmentation and personalization. |
 
 
 
