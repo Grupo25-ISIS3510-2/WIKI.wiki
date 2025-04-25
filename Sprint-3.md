@@ -72,7 +72,8 @@ Question | Type | Justification | App
 
 Question | Type | Justification | App
 -- | -- | -- | --
-What interests selected by users are related to the lowest number of available products? | Type 3 - Features Analysis | This helps identify underrepresented categories and guide users or the team to create or promote content in those areas, improving the app’s offer. | The app collects each user’s interests and tags associated with products. By comparing both, we can determine which interests have low product availability and take actions to balance the content.
+Should we suggest users to publish products in interests with currently low supply? | Type 2 | This hypothesis assumes that if users are guided to publish in categories with low supply, the app’s content diversity and usefulness will improve. Testing this can validate if such suggestions increase publication rates in those categories. | The app knows user interests and tracks product publication data per category, allowing it to identify underrepresented areas and test whether personalized suggestions encourage content creation in those segments.
+
 
 
 ---
