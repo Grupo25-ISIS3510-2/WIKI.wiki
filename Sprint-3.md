@@ -70,9 +70,10 @@ Question | Type | Justification | App
 |  | | |  |  | 
 
 
-Question | Type | Justification | App
--- | -- | -- | --
-Should we suggest users to publish products in interests with currently low supply? | Type 2 | This hypothesis assumes that if users are guided to publish in categories with low supply, the app’s content diversity and usefulness will improve. Testing this can validate if such suggestions increase publication rates in those categories. | The app knows user interests and tracks product publication data per category, allowing it to identify underrepresented areas and test whether personalized suggestions encourage content creation in those segments.
+| **Question** | **Type** | **Justification** | **App** |
+|--------------|----------|-------------------|---------|
+| Should we implement a functionality that suggests users to publish products in interests with currently low supply? | Type 3 | This question focuses on creating or enhancing a feature in the app. In this case, a functionality that identifies underrepresented categories and recommends them to users. This goes beyond a simple improvement in interaction; it involves modifying the app to include a strategic feature that can influence content distribution and visibility. | The app now includes a "Products to promote" section that detects categories with low supply and suggests them to users, aiming to increase visibility and diversity of the catalog. |
+
 
 
 
