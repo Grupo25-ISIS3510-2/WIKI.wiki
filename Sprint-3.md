@@ -32,7 +32,7 @@
 
 | **Strategy** | **Description** |
 |-----------------------------|-----------------------------|
-|**Eventual connectivity**|When a user sends a chat message without an internet connection, the app immediately adds it to the conversation view with a pending status indicator (such as a clock icon or dimmed style), ensuring a seamless user experience. Simultaneously, the message is saved locally using Room with a pendingSync flag. A background task managed by WorkManager (SyncMessagesWorker) periodically checks for network availability. Once connectivity is restored, the app automatically uploads all pending messages to Firestore and updates the local database, removing the pending status from the UI. This approach ensures that users can continue their conversations without interruption, maintaining a responsive and resilient chat experience even in offline scenarios.|
+|**Eventual connectivity**|When a user sends a chat message without an internet connection, the app immediately adds it to the conversation view with a pending status indicator (with a clock icon), ensuring a seamless user experience. Simultaneously, the message is saved locally using Room with a pendingSync flag. A background task managed by WorkManager (SyncMessagesWorker) periodically checks for network availability. Once connectivity is restored, the app automatically uploads all pending messages to Firestore and updates the local database, removing the pending status from the UI. This approach ensures that users can continue their conversations without interruption, maintaining a responsive and resilient chat experience even in offline scenarios.|
 |**Local Storage**||
 |**Multi-threading / Concurrency**||
 |**Caching**||
