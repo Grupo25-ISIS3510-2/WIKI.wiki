@@ -17,7 +17,7 @@
 
 # Strategies implemented
 
-##Kotlin
+## Kotlin
 
 | **Strategy** | **Description** |
 |-----------------------------|-----------------------------|
@@ -27,7 +27,7 @@
 |**Caching**|1. Regarding image management, a local caching strategy was designed using the Glide library, focused on improving the app's visual performance and reducing mobile data consumption. With this strategy, images displayed in sections such as the catalog or product history are automatically cached once downloaded. This means that if the user views the same images again later, they don't need to re-download them from the internet, significantly improving loading times and smoother browsing.<br>2. We load chat profile pictures (in both PagChat and ChatDetailScreen) with GlideImage (or AsyncImage with Coil) configured to cache images on disk and in memory. Once a user’s avatar or product image is loaded, subsequent views read it from the local cache instead of re-downloading, drastically speeding up rendering and cutting data usage, especially when scrolling through many chats or reopening a conversation.|
 
 
-##Flutter
+## Flutter
 
 
 | **Strategy** | **Description** |
