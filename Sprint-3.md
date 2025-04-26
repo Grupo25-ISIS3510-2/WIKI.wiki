@@ -11,8 +11,8 @@
 |When a user adds a new product, it is initially saved in a local database (Room). If there is no internet connection, the product is marked as pending synchronization. When connectivity is detected again, the product is automatically uploaded to the remote server and removed from the local database. While the product is pending, a clock icon is displayed as a visual indicator of its status.| 3 | Kotlin|
 |To optimize the loading of images in the catalog or product history, even without an Internet connection, the use of the Glide library was implemented.| 3 | Kotlin|
 |Category interaction tracking system that records user interactions with categories and adjusts the user interface based on those interactions to improve navigation and product visibility.|3|Kotlin|
-|A favorites button was added to each product, allowing users to add products to a favorites section where they can consult them later.|3|Flutter|
-|Implemented eventual connectivity in chat: messages are queued when sent offline and automatically delivered when connectivity is restored.|3|Flutter|
+|A favorites button was added to each product, allowing users to add products to a favorites section where they can consult them later.|3|Flutter - Nicolas Lara|
+|Implemented eventual connectivity in chat: messages are queued when sent offline and automatically delivered when connectivity is restored.|3|Flutter - Nicolas Lara|
 ---
 
 # Strategies implemented
