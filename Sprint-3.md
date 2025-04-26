@@ -17,6 +17,9 @@
 | User registration system saves new users into Firebase Authentication and Firestore, ensuring proper integration with login and chat functionalities. | 2 | Flutter |
 | A favorites button was added to each product, allowing users to add products to a favorites section where they can consult them later. | 3 | Flutter - Nicolas Lara |
 | Implemented eventual connectivity in chat: messages are queued when sent offline and automatically delivered when connectivity is restored. | 3 | Flutter - Nicolas Lara |
+| Local storage system for contacts: contacts are updated when changes are detected and stored locally to reduce database calls. | 3 | Flutter - Joan Amaya |
+| Local storage system for messages: messages are stored locally using Shared Preferences per device, and Firebase is only used to retrieve the latest unread messages. | 3 | Flutter - Joan Amaya |
+| After closing a chat, users select the meeting point where they met with the seller on a map, allowing validation of the midpoint suggestion feature. | 3 | Flutter - Joan Amaya |
 
 ---
 
