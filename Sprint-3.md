@@ -115,8 +115,11 @@ If an unread message exists, it is retrieved from Firebase, added to the new loc
 Otherwise, only the locally cached messages are shown.
 Pablo chat with android emulator:
 ![image](https://github.com/user-attachments/assets/7b776f29-3179-46ae-aeed-75074e6ad976)
+
 Pablo chat with phone:
+
 ![image](https://github.com/user-attachments/assets/4c25eed2-7b3a-4fb1-ae9a-4d9970326153)
+
 The chat is local storage only, firebase only uploads the last chats that have not being read
 
 
