@@ -122,6 +122,29 @@
 
 ![Imagen de WhatsApp 2025-04-26 a las 01 25 33_72f39c24](https://github.com/user-attachments/assets/7de8ea56-8218-4989-abe3-0a6358eca97f)
 
+| **Id connectivity scenario** | 3 |
+|------------------------------|---|
+| **Event description** | The user wants to send a message via chat to a buyer or seller, but there is no internet connection. |
+| **System response** | The system will queue the message and mark it with a clock (similar to WhatsApp), waiting for the connection to be restored. |
+| **Possible Antipatterns** | 3,5,8 |
+| **Caching + Retrieving strategy** | 3 |
+| **Storage Type** | 3.b |
+| **Stored data type** | document: { senderUuid, receiverUuid, content, date } |
+
+First, a test message is sent to check that messages arrive with connectivity enabled (on the left is the sender and on the right is the recipient)
+
+![a](https://github.com/user-attachments/assets/df14db69-562a-4812-990c-ffe5c0c2cc4c)
+
+The sender's internet connection is then disconnected, and a message is sent. The message is queued (you can see the clock indicating that the message is being sent, but it can't because there's no internet connection), and you can see that the recipient hasn't received the message.
+
+![b](https://github.com/user-attachments/assets/4f42417a-926c-4ca0-ac6c-9a3ffbfd3ed2)
+
+Finally the internet is back on, the sender's message is sent and reaches the recipient.
+
+![c](https://github.com/user-attachments/assets/eaa144e9-a79c-43da-a897-6a6478ae1ed0)
+
+
+
 
 | **Id connectivity scenario**     | 7 |
 |----------------------------------|---|
