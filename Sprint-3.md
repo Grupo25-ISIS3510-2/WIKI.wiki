@@ -22,7 +22,7 @@
 | After closing a chat, users select the meeting point where they met with the seller on a map, allowing validation of the midpoint suggestion feature. | 3 | Flutter - Joan Amaya | 
 | Added cache for loading product images in the HomePage, improving loading speed and offline viewing experience. | 3 | Flutter - Pablo Lara |
 | Added cache for loading product images in the ProductDetailPage, ensuring faster display and offline access. | 3 | Flutter - Pablo Lara |
-
+| Implemented a BQ to track which types of university products are most in demand and how this demand changes throughout the semester, by recording purchases categorized by month in Firebase. | 3 | Flutter - Pablo Lara |
 ---
 
 # Strategies implemented
