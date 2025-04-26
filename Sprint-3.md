@@ -75,6 +75,25 @@
 | **Storage Type** | 2.a |
 | **Stored data type** | list of documents: { productId, name, description, price, imageUrl, lastUpdated } |
 
+| **Id connectivity scenario** | 3 |
+|-----------------------------|---|
+| **Event description**       | The device regains connectivity and there are one or more messages marked pendingSync in the local database. |
+| **System response**         | A background WorkManager task (SyncMessagesWorker) runs, reads all pending messages from Room, uploads them to Firestore, and then clears their pendingSync flags locally. |
+| **Possible Antipatterns**   | 7 (Unavailable functionality after connection recovery), 9 (Unexpected result from background process) |
+| **Caching + Retrieving strategy** | Cache then network (background sync): cached writes are flushed to the network automatically when online. |
+| **Storage Type**            | 2.b – Room |
+| **Stored data type**        | MessageEntity: { chatId: String, text: String, senderId: String, timestamp: Long, pendingSync: Boolean } |
+
+| **Id connectivity scenario** | 4 |
+|-----------------------------|---|
+| **Event description**       | The user taps the “Ver ubicación” button to open the chat map screen while the device is offline. |
+| **System response**         | 1. Show a dialog: “No tienes conexión. Conéctate para visualizar el mapa.”<br>2.Load and display cached user locations from Room if available.<br>3. Disable real-time navigation controls until connectivity is restored.|
+| **Possible Antipatterns**   | 1 (Blocked app), 4 (Lost content), 6 (Generic fallback without data) |
+| **Caching + Retrieving strategy** | Network falling back to cache: attempt fresh data from Firestore first, but on failure read from Room’s cached locations. |
+| **Storage Type**            | 2.b – Room |
+| **Stored data type**        | ChatLocationEntity: { chatId: String, userUID: String, latitude: Double, longitude: Double, timestamp: Long } |
+
+
 ## Flutter scenarios
 
 | **Id connectivity scenario**     | 2 |
