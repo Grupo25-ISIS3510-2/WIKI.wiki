@@ -2,7 +2,7 @@
 | Implemented Feature | Sprint | App|
 |------------------|---| -----|
 | Store GPS system detects the user's proximity to points of sale and displays contextual notifications. |2| Kotlin|
-| - Kotlin: The home screen displays a section of recommended products from your favorite category based on saved products.<br>- Flutter: Rating screen that allows you to rate and give opinions on how your experience was during the purchasing process. |2|
+| - Kotlin: The home screen displays a section of recommended products from your favorite category based on saved products.<br>- Flutter: Rating screen that allows you to rate and give opinions on how your experience was during the purchasing process. |2| Kotlin - Flutter|
 | Chat with the seller allows users to find a recommended meeting location based on nearby stores. |2|
 | Home screen displays recommended products based on the user's preferences and previous purchases. |2| Kotlin|
 | Login screen implementation enables users to register and securely authenticate their credentials. |2|
