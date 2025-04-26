@@ -33,23 +33,14 @@
 | **Strategy** | **Description** |
 |-----------------------------|-----------------------------|
 |**Eventual connectivity - Implemented by Nicolas Lara**|When a user sends a chat message without an internet connection, the app immediately adds it to the conversation view with a pending status indicator (with a clock icon), ensuring a seamless user experience. Simultaneously, the message is saved locally using Room with a pendingSync flag. A background task managed by WorkManager (SyncMessagesWorker) periodically checks for network availability. Once connectivity is restored, the app automatically uploads all pending messages to Firestore and updates the local database, removing the pending status from the UI. This approach ensures that users can continue their conversations without interruption, maintaining a responsive and resilient chat experience even in offline scenarios.|
-|**Local Storage**||
-|**Multi-threading / Concurrency**||
-|**Caching**||
+|**Local Storage**| |
+|**Multi-threading / Concurrency - Implemented by Nicolas Lara, Pablo Lara and Joan Amaya**|Although Flutter does not use traditional multi-threading, asynchronous programming was implemented through Futures and async/await to manage concurrent tasks efficiently. For example, fetching user preferences, favorites, and product information from Firestore was handled using async functions. This allowed heavy operations, such as network requests, to run without blocking the main UI thread, keeping the app responsive and improving the user experience.|
+|**Caching**| |
 
-# Eventual Connectivity Strategies
-
-| **Id connectivity scenario** |  |
-|-----------------------------|---|
-| **Event description**       | |
-| **System response**         |  |
-| **Possible Antipatterns**   ||
-| **Caching + Retrieving strategy** |  |
-| **Storage Type**            |  |
-| **Stored data type**        | |
 
 
 
+# Eventual Connectivity Strategies
 
 
 | **Id connectivity scenario** | 3 |
@@ -198,7 +189,7 @@ The chat is local storage only, firebase only uploads the last chats that have n
 
 | **Question** | **Type** | **Justification** | **App** |
 |--------------|----------|-------------------|---------|
-| ¿Cómo influye mostrar intereses con baja oferta a los usuarios sobre la cantidad de publicaciones en esas categorías? | Type 3 | This question aims to evaluate the impact of an implemented feature that displays underrepresented categories to users. The goal is to understand whether this strategy encourages sellers to publish products in those areas, helping balance the supply across interests and improve catalog diversity. | The app includes a screen called “Products to promote” that informs sellers about interests with low product availability. This information is intended to motivate them to publish in those categories through the selling interface. |
+| How does showing users low-supply interests affect the number of posts in those categories? | Type 3 | This question aims to evaluate the impact of an implemented feature that displays underrepresented categories to users. The goal is to understand whether this strategy encourages sellers to publish products in those areas, helping balance the supply across interests and improve catalog diversity. | The app includes a screen called “Products to promote” that informs sellers about interests with low product availability. This information is intended to motivate them to publish in those categories through the selling interface. |
 | ¿How much do users interact with the "My Posts" feature in MarketAndes? | Type 3 |This question seeks to analyze the level of user interaction with the "My Posts" feature, evaluating metrics such as frequency of use, the number of unique users who access this section, and session duration. The information collected will determine whether this feature is perceived as useful and relevant, and whether it adds value to the overall user experience in the app. | Use the collected data to improve or redesign the feature, adjust its visibility within the navigation flow, or prioritize new features based on actual user behavior. It can also inform decisions about segmentation and personalization. |
 | Are users using the suggested meetup points on the map when arranging transactions? | Type 3 | This question aims to evaluate the adoption and usage rate of the meetup map feature in the app. By analyzing how often users open the map and select a meetup point, we can determine if this functionality is intuitive and valuable, or if improvements in UX/UI are needed to make it more effective. | Analyze the collected telemetry data to decide whether to redesign the meetup map experience, increase its visibility, or eventually remove it if its adoption is critically low. This ensures resources are focused on high-impact features. |
 | How does saving products as favorites impact users' purchasing behavior? | Type 3 | This question aims to explore the influence of the "Favorites" feature on users' purchasing decisions. By analyzing how frequently users who save products as favorites end up making a purchase, we can understand if the feature serves as a reminder, increases user engagement, or helps users make more informed purchasing decisions. | The app allows users to save products they are interested in as favorites, which are then easily accessible from their profile. This feature aims to keep products in users' minds, potentially encouraging future purchases. Data collected from user interactions can be used to assess whether this feature is effectively driving conversions and improving user experience. |
