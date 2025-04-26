@@ -19,7 +19,9 @@
 | Implemented eventual connectivity in chat: messages are queued when sent offline and automatically delivered when connectivity is restored. | 3 | Flutter - Nicolas Lara |
 | Local storage system for contacts: contacts are updated when changes are detected and stored locally to reduce database calls. | 3 | Flutter - Joan Amaya |
 | Local storage system for messages: messages are stored locally using Shared Preferences per device, and Firebase is only used to retrieve the latest unread messages. | 3 | Flutter - Joan Amaya |
-| After closing a chat, users select the meeting point where they met with the seller on a map, allowing validation of the midpoint suggestion feature. | 3 | Flutter - Joan Amaya |
+| After closing a chat, users select the meeting point where they met with the seller on a map, allowing validation of the midpoint suggestion feature. | 3 | Flutter - Joan Amaya | 
+| Added cache for loading product images in the HomePage, improving loading speed and offline viewing experience. | 3 | Flutter - Pablo Lara |
+| Added cache for loading product images in the ProductDetailPage, ensuring faster display and offline access. | 3 | Flutter - Pablo Lara |
 
 ---
 
