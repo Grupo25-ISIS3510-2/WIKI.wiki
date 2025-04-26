@@ -10,6 +10,7 @@
 |In the "My Posts" section, in addition to displaying the list of uploaded products, you can also view statistics for each post (such as the number of views)| 3 | Kotlin
 |When a user adds a new product, it is initially saved in a local database (Room). If there is no internet connection, the product is marked as pending synchronization. When connectivity is detected again, the product is automatically uploaded to the remote server and removed from the local database. While the product is pending, a clock icon is displayed as a visual indicator of its status.| 3 | Kotlin|
 |To optimize the loading of images in the catalog or product history, even without an Internet connection, the use of the Glide library was implemented.| 3 | Kotlin|
+| Are users using the suggested meetup points on the map when arranging transactions? | Type 3 | This question aims to evaluate the adoption and usage rate of the meetup map feature in the app. By analyzing how often users open the map and select a meetup point, we can determine if this functionality is intuitive and valuable, or if improvements in UX/UI are needed to make it more effective. | Analyze the collected telemetry data to decide whether to redesign the meetup map experience, increase its visibility, or eventually remove it if its adoption is critically low. This ensures resources are focused on high-impact features. |
 ---
 
 
