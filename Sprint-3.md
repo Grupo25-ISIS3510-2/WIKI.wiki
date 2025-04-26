@@ -105,6 +105,7 @@ This mechanism ensures fast loading times while maintaining consistency with the
 | **Caching + Retrieving strategy**| 1. Cache, falling back to network |
 | **Storage Type**                 | 3.c Other (Flutter) → SharedPreferences |
 | **Stored data type**             | List of messages as JSON-encoded maps `<string, dynamic>` |
+
 **Event description:**
 Each device maintains its own independent local message history, similar to WhatsApp when no backup is available.  
 When a user accesses a chat from a different device, the previous message history is not synchronized.  
