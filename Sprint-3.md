@@ -1,18 +1,23 @@
 # List of Implemented Features
-| Implemented Feature | Sprint | App|
-|------------------|---| -----|
-| Store GPS system detects the user's proximity to points of sale and displays contextual notifications. |2| Kotlin|
-| - Kotlin: The home screen displays a section of recommended products from your favorite category based on saved products.<br>- Flutter: Rating screen that allows you to rate and give opinions on how your experience was during the purchasing process. |2| Kotlin - Flutter|
-| Chat with the seller allows users to find a recommended meeting location based on nearby stores. |2|
-| Home screen displays recommended products based on the user's preferences and previous purchases. |2| Kotlin|
-| Login screen implementation enables users to register and securely authenticate their credentials. |2|
-| Integration with Firebase Firestore to retrieve and store the list of products for sale and user chat history. |2|
-|In the "My Posts" section, in addition to displaying the list of uploaded products, you can also view statistics for each post (such as the number of views)| 3 | Kotlin
-|When a user adds a new product, it is initially saved in a local database (Room). If there is no internet connection, the product is marked as pending synchronization. When connectivity is detected again, the product is automatically uploaded to the remote server and removed from the local database. While the product is pending, a clock icon is displayed as a visual indicator of its status.| 3 | Kotlin|
-|To optimize the loading of images in the catalog or product history, even without an Internet connection, the use of the Glide library was implemented.| 3 | Kotlin|
-|Category interaction tracking system that records user interactions with categories and adjusts the user interface based on those interactions to improve navigation and product visibility.|3|Kotlin|
-|A favorites button was added to each product, allowing users to add products to a favorites section where they can consult them later.|3|Flutter - Nicolas Lara|
-|Implemented eventual connectivity in chat: messages are queued when sent offline and automatically delivered when connectivity is restored.|3|Flutter - Nicolas Lara|
+| Description | Type | Technology |
+|:---|:---|:---|
+| Store GPS system detects the user's proximity to points of sale and displays contextual notifications. | 2 | Kotlin |
+| - Kotlin: The home screen displays a section of recommended products from your favorite category based on saved products.<br>- Flutter: Rating screen that allows you to rate and give opinions on how your experience was during the purchasing process. | 2 | Kotlin - Flutter |
+| Chat with the seller allows users to find a recommended meeting location based on nearby stores. | 2 | Flutter |
+| Home screen displays recommended products based on the user's preferences and previous purchases. | 2 | Kotlin |
+| Login screen implementation enables users to register and securely authenticate their credentials. | 2 | Flutter |
+| Integration with Firebase Firestore to retrieve and store the list of products for sale and user chat history. | 2 | Flutter |
+| In the "My Posts" section, in addition to displaying the list of uploaded products, you can also view statistics for each post (such as the number of views). | 3 | Kotlin |
+| When a user adds a new product, it is initially saved in a local database (Room). If there is no internet connection, the product is marked as pending synchronization. When connectivity is detected again, the product is automatically uploaded to the remote server and removed from the local database. While the product is pending, a clock icon is displayed as a visual indicator of its status. | 3 | Kotlin |
+| To optimize the loading of images in the catalog or product history, even without an Internet connection, the use of the Glide library was implemented. | 3 | Kotlin |
+| Category interaction tracking system that records user interactions with categories and adjusts the user interface based on those interactions to improve navigation and product visibility. | 3 | Kotlin |
+| Real-time map calculates the midpoint route between the two users to suggest the optimal meeting point. | 3 | Flutter |
+| Contact list in the chat section displays the users with whom transactions have been initiated or completed. | 3 | Flutter |
+| Message list system for each purchase and sale, allowing users to view the complete history of conversations related to their transactions. | 3 | Flutter |
+| User registration system saves new users into Firebase Authentication and Firestore, ensuring proper integration with login and chat functionalities. | 2 | Flutter |
+| A favorites button was added to each product, allowing users to add products to a favorites section where they can consult them later. | 3 | Flutter - Nicolas Lara |
+| Implemented eventual connectivity in chat: messages are queued when sent offline and automatically delivered when connectivity is restored. | 3 | Flutter - Nicolas Lara |
+
 ---
 
 # Strategies implemented
