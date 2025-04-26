@@ -106,11 +106,6 @@
 
 # Business Questions
 
-Question | Type | Justification | App
--- | -- | -- | --
-|  | | |  |  | 
-
-
 | **Question** | **Type** | **Justification** | **App** |
 |--------------|----------|-------------------|---------|
 | ¿Cómo influye mostrar intereses con baja oferta a los usuarios sobre la cantidad de publicaciones en esas categorías? | Type 3 | This question aims to evaluate the impact of an implemented feature that displays underrepresented categories to users. The goal is to understand whether this strategy encourages sellers to publish products in those areas, helping balance the supply across interests and improve catalog diversity. | The app includes a screen called “Products to promote” that informs sellers about interests with low product availability. This information is intended to motivate them to publish in those categories through the selling interface. |
