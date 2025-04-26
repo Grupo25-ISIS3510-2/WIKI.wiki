@@ -111,14 +111,14 @@
 
 ## Flutter scenarios
 
-| **Id connectivity scenario**     | 2 |
+| **Id connectivity scenario**     | 1 |
 |----------------------------------|---|
-| **Event description**            | The user is filling out the form to post a product for sale and clicks submit, but no response is received from the server due to lost connection. |
-| **System response**              | Queue the data submission until connectivity is restored and inform the user that the product will be published once the connection is reestablished. |
+| **Event description**            | The user opens the app to view product images. If the device is offline, the images are retrieved from the local cache instead of the network. |
+| **System response**              | Display cached images instantly if available; otherwise, show a fallback icon indicating the image is not available. |
 | **Possible Antipatterns**        | 3, 5, 7 |
-| **Caching + Retrieving strategy**| Cache, falling back to network |
+| **Caching + Retrieving strategy**| Cache first, falling back to network |
 | **Storage Type**                 | 2.c |
-| **Stored data type**             | Key-value `<string, string>` |
+| **Stored data type**             | Key-value `<string, file>` |
 
 
 
