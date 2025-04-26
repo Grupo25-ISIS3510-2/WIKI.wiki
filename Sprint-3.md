@@ -82,6 +82,16 @@
 | **Storage Type**                 | 3.c Other (Flutter) → SharedPreferences |
 | **Stored data type**             | Key-value `<string, string>` (serialized list of chat/contact data) |
 
+| **Id connectivity scenario**     | 8 |
+|----------------------------------|---|
+| **Event description**            | The user opens a chat. All messages are loaded from local storage. The app checks Firebase for a new message (in lastMessage collection) only if it hasn’t been marked as read (`showed: false`). |
+| **System response**              | Show all locally cached messages immediately. If a new message is found in Firebase, mark it as read and append it to local storage. |
+| **Possible Antipatterns**        | 3, 5, 7 |
+| **Caching + Retrieving strategy**| 1. Cache, falling back to network |
+| **Storage Type**                 | 3.c Other (Flutter) → SharedPreferences |
+| **Stored data type**             | List of messages as JSON-encoded maps `<string, dynamic>` |
+
+
 
 
 
