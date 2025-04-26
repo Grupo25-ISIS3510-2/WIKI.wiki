@@ -120,6 +120,7 @@
 | **Storage Type**                 | 2.c |
 | **Stored data type**             | Key-value `<string, file>` |
 
+![Imagen de WhatsApp 2025-04-26 a las 01 25 33_72f39c24](https://github.com/user-attachments/assets/7de8ea56-8218-4989-abe3-0a6358eca97f)
 
 
 | **Id connectivity scenario**     | 7 |
