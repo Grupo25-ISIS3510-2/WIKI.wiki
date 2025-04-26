@@ -63,6 +63,17 @@
 | **Storage Type** | 2.a |
 | **Stored data type** | list of documents: { productId, name, description, price, imageUrl, lastUpdated } |
 
+## Flutter scenarios
+
+| **Id connectivity scenario**     | 7 |
+|----------------------------------|---|
+| **Event description**            | The user opens the chats tab. The app checks if local data is updated using a lastUpdate timestamp; if it is, it loads from cache. Otherwise, it fetches from Firebase and updates the local storage. |
+| **System response**              | Load chats from local storage if up to date; if not, retrieve from Firebase, update local cache, and then display. |
+| **Possible Antipatterns**        | 3, 5, 7 |
+| **Caching + Retrieving strategy**| 1. Cache, falling back to network |
+| **Storage Type**                 | 3.c Other (Flutter) → SharedPreferences |
+| **Stored data type**             | Key-value `<string, string>` (serialized list of chat/contact data) |
+
 
 
 
