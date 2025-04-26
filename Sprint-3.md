@@ -1,12 +1,12 @@
 # List of Implemented Features
-| Implemented Feature 
-|------------------|
-| Store GPS system detects the user's proximity to points of sale and displays contextual notifications. |
-| - Kotlin: The home screen displays a section of recommended products from your favorite category based on saved products.<br>- Flutter: Rating screen that allows you to rate and give opinions on how your experience was during the purchasing process. |
-| Chat with the seller allows users to find a recommended meeting location based on nearby stores. |
-| Home screen displays recommended products based on the user's preferences and previous purchases. |
-| Login screen implementation enables users to register and securely authenticate their credentials. |
-| Integration with Firebase Firestore to retrieve and store the list of products for sale and user chat history. |
+| Implemented Feature | Sprint
+|------------------|---|
+| Store GPS system detects the user's proximity to points of sale and displays contextual notifications. |2|
+| - Kotlin: The home screen displays a section of recommended products from your favorite category based on saved products.<br>- Flutter: Rating screen that allows you to rate and give opinions on how your experience was during the purchasing process. |2|
+| Chat with the seller allows users to find a recommended meeting location based on nearby stores. |2|
+| Home screen displays recommended products based on the user's preferences and previous purchases. |2|
+| Login screen implementation enables users to register and securely authenticate their credentials. |2|
+| Integration with Firebase Firestore to retrieve and store the list of products for sale and user chat history. |2|
 ---
 
 
