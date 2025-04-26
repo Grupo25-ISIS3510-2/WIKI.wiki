@@ -105,6 +105,18 @@ This mechanism ensures fast loading times while maintaining consistency with the
 | **Caching + Retrieving strategy**| 1. Cache, falling back to network |
 | **Storage Type**                 | 3.c Other (Flutter) → SharedPreferences |
 | **Stored data type**             | List of messages as JSON-encoded maps `<string, dynamic>` |
+**Event description:**
+Each device maintains its own independent local message history, similar to WhatsApp when no backup is available.  
+When a user accesses a chat from a different device, the previous message history is not synchronized.  
+Instead, a new local chat history is created from scratch.  
+Messages are not fully stored in Firebase; only the last unread message for the other user is available.  
+If an unread message exists, it is retrieved from Firebase, added to the new local history, and marked as read.  
+Otherwise, only the locally cached messages are shown.
+Pablo chat with android emulator:
+![image](https://github.com/user-attachments/assets/7b776f29-3179-46ae-aeed-75074e6ad976)
+Pablo chat with phone:
+![Imagen de WhatsApp 2025-04-25 a las 20 01 32_6e2174e7](https://github.com/user-attachments/assets/809acf94-9fe7-4d71-88bf-059dffcf1140)
+The chat is local storage only, firebase only uploads the last chats that have not being read
 
 
 
