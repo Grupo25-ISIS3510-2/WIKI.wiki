@@ -13,7 +13,16 @@
 |Category interaction tracking system that records user interactions with categories and adjusts the user interface based on those interactions to improve navigation and product visibility.|3|Kotlin|
 ---
 
+# Strategies implemented
 
+| **Strategy** | **Description** |
+|-----------------------------|-----------------------------|
+|**Eventual connectivit**|Navigation functionality on the store map. If the user presses the "Ir" button to navigate to a store but has a poor connection, the app displays a clear message: "You don't have a stable connection. Store address: [address selected]. This allows the user to still reach their destination using the text address, without the need for real-time navigation. This solution improves the app's resilience and allows the system to remain useful even under adverse network conditions.|
+|**Local Storage**|This strategy is especially applicable to the process of uploading new products. When a user adds a product for sale and there is no connection available, the data is temporarily saved in the local database and the product is marked as "pending sync." Visually, these products are distinguished by a clock icon, indicating they are waiting for connectivity to be uploaded to the server. Once the device detects that it has regained connection, automatic syncing occurs, uploading the products to the remote database and deleting them from local storage. This strategy not only ensures data is not lost, but also allows for a seamless user experience even without a network.|
+|**Multi-threading / Concurrency**|This strategy is applied in the "My Posts" section, where, in addition to the product list, specific statistics for each post (e.g., number of views) are displayed.
+To prevent the app from becoming slow or unresponsive when loading a lot of data simultaneously, an asynchronous approach is used: each post launches a separate task using async {}, and then all tasks are coordinated using awaitAll() to collect the results at the same time.
+This allows statistics to be queried in parallel without blocking the UI, ensuring fast response times even when there are many posts to process simultaneously.|
+|**Caching**|Regarding image management, a local caching strategy was designed using the Glide library, focused on improving the app's visual performance and reducing mobile data consumption. With this strategy, images displayed in sections such as the catalog or product history are automatically cached once downloaded. This means that if the user views the same images again later, they don't need to re-download them from the internet, significantly improving loading times and smoother browsing.|
 
 # Eventual Connectivity Strategies
 
