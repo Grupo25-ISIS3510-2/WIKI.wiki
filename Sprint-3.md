@@ -1,3 +1,8 @@
+# Functionalities
+
+
+
+
 # Eventual Connectivity Strategies
 
 | **Id connectivity scenario** |  |
