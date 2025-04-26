@@ -116,7 +116,7 @@ Otherwise, only the locally cached messages are shown.
 Pablo chat with android emulator:
 ![image](https://github.com/user-attachments/assets/7b776f29-3179-46ae-aeed-75074e6ad976)
 Pablo chat with phone:
-![Imagen de WhatsApp 2025-04-25 a las 20 01 32_6e2174e7](https://github.com/user-attachments/assets/809acf94-9fe7-4d71-88bf-059dffcf1140)
+![image](https://github.com/user-attachments/assets/4c25eed2-7b3a-4fb1-ae9a-4d9970326153)
 The chat is local storage only, firebase only uploads the last chats that have not being read
 
 
