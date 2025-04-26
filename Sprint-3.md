@@ -88,6 +88,13 @@
 | **Caching + Retrieving strategy**| 1. Cache, falling back to network |
 | **Storage Type**                 | 3.c Other (Flutter) → SharedPreferences |
 | **Stored data type**             | Key-value `<string, string>` (serialized list of chat/contact data) |
+**Event description:**
+When the user accesses the chat list, the app first checks the locally cached contacts. It compares the `lastUpdate` timestamp stored in local storage with the `lastUpdate` in Firebase. If they match, the app loads the contacts from local storage; otherwise, it fetches the updated list from Firebase and replaces the local cache. This ensures quick loading while keeping data consistent.
+![image](https://github.com/user-attachments/assets/b299babb-72a8-4e93-8bb2-7896606dfad1)
+![image](https://github.com/user-attachments/assets/bd939c44-9b41-4003-9f7b-a4d5e40d8df9)
+- If both timestamps match, the app loads the data from local storage and prints "Usando local" in the console.  
+- If the timestamps differ, it fetches the updated contacts from Firebase, prints "Firebase filtrado" in the console, and updates the local cache accordingly.  
+This mechanism ensures fast loading times while maintaining consistency with the server data.
 
 | **Id connectivity scenario**     | 8 |
 |----------------------------------|---|
