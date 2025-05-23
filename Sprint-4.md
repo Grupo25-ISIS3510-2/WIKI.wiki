@@ -1,1 +1,42 @@
 # List of Implemented Features
+| Description | Sprint| Technology |
+|:---|:---|:---|
+| Store GPS system detects the user's proximity to points of sale and displays contextual notifications. | 2 | Kotlin |
+| - Kotlin: The home screen displays a section of recommended products from your favorite category based on saved products.<br>- Flutter: Rating screen that allows you to rate and give opinions on how your experience was during the purchasing process. | 2 | Kotlin - Flutter |
+| Chat with the seller allows users to find a recommended meeting location based on nearby stores. | 2 | Flutter |
+| Home screen displays recommended products based on the user's preferences and previous purchases. | 2 | Kotlin |
+| Login screen implementation enables users to register and securely authenticate their credentials. | 2 | Flutter |
+| Integration with Firebase Firestore to retrieve and store the list of products for sale and user chat history. | 2 | Flutter |
+| In the "My Posts" section, in addition to displaying the list of uploaded products, you can also view statistics for each post (such as the number of views). | 3 | Kotlin |
+| When a user adds a new product, it is initially saved in a local database (Room). If there is no internet connection, the product is marked as pending synchronization. When connectivity is detected again, the product is automatically uploaded to the remote server and removed from the local database. While the product is pending, a clock icon is displayed as a visual indicator of its status. | 3 | Kotlin |
+| To optimize the loading of images in the catalog or product history, even without an Internet connection, the use of the Glide library was implemented. | 3 | Kotlin |
+| Category interaction tracking system that records user interactions with categories and adjusts the user interface based on those interactions to improve navigation and product visibility. | 3 | Kotlin |
+| Real-time map calculates the midpoint route between the two users to suggest the optimal meeting point. | 3 | Flutter |
+| Contact list in the chat section displays the users with whom transactions have been initiated or completed. | 3 | Flutter |
+| Message list system for each purchase and sale, allowing users to view the complete history of conversations related to their transactions. | 3 | Flutter |
+| User registration system saves new users into Firebase Authentication and Firestore, ensuring proper integration with login and chat functionalities. | 2 | Flutter |
+| A favorites button was added to each product, allowing users to add products to a favorites section where they can consult them later. | 3 | Flutter - Nicolas Lara |
+| Implemented eventual connectivity in chat: messages are queued when sent offline and automatically delivered when connectivity is restored. | 3 | Flutter - Nicolas Lara |
+| Local storage system for contacts: contacts are updated when changes are detected and stored locally to reduce database calls. | 3 | Flutter - Joan Amaya |
+| Local storage system for messages: messages are stored locally using Shared Preferences per device, and Firebase is only used to retrieve the latest unread messages. | 3 | Flutter - Joan Amaya |
+| After closing a chat, users select the meeting point where they met with the seller on a map, allowing validation of the midpoint suggestion feature. | 3 | Flutter - Joan Amaya | 
+| Added cache for loading product images in the HomePage, improving loading speed and offline viewing experience. | 3 | Flutter - Pablo Lara |
+| Added cache for loading product images in the ProductDetailPage, ensuring faster display and offline access. | 3 | Flutter - Pablo Lara |
+| Implemented a BQ to track which types of university products are most in demand and how this demand changes throughout the semester, by recording purchases categorized by month in Firebase. | 3 | Flutter - Pablo Lara |
+| A view was created in the app that allows users to choose whether to list products for sale or exchange. Depending on the action, users can register their products through a simple and intuitive form, making it easier to list them on the platform. | 4 | Kotlin - Daniela|
+---
+
+# Strategies implemented
+
+## Kotlin
+
+| **Strategy** | **Description** | **Sprint**|
+|-----------------------------|-----------------------------|-----------------------------|
+|**Eventual connectivity**|1. Navigation functionality on the store map. If the user presses the "Ir" button to navigate to a store but has a poor connection, the app displays a clear message: "You don't have a stable connection. Store address: [address selected]. This allows the user to still reach their destination using the text address, without the need for real-time navigation. This solution improves the app's resilience and allows the system to remain useful even under adverse network conditions.<br>2. When the user writes and “sends” a chat message without network, it’s saved in Room with a pendingSync flag. The UI shows it immediately (e.g. greyed-out or with a clock icon). A WorkManager job (SyncMessagesWorker) periodically runs in the background; once connectivity is restored it uploads all pending messages to Firestore and then removes them from the local DB. This ensures the user can keep chatting even when offline, and their messages arrive as soon as the network returns.|3|
+|**Local Storage**|1. This strategy is especially applicable to the process of uploading new products. When a user adds a product for sale and there is no connection available, the data is temporarily saved in the local database and the product is marked as "pending sync." Visually, these products are distinguished by a clock icon, indicating they are waiting for connectivity to be uploaded to the server. Once the device detects that it has regained connection, automatic syncing occurs, uploading the products to the remote database and deleting them from local storage. This strategy not only ensures data is not lost, but also allows for a seamless user experience even without a network.<br>2. Every incoming and outgoing message is stored in a local MessageEntity table via MessageDao. On opening a chat, the app first loads messages from Room (so the history appears instantly, offline or online), then attaches a Firestore listener for new messages. This guarantees persistence of the full conversation locally and a seamless experience when network conditions fluctuate.|3|
+|**Multi-threading / Concurrency**|1. This strategy is applied in the "My Posts" section, where, in addition to the product list, specific statistics for each post (e.g., number of views) are displayed. To prevent the app from becoming slow or unresponsive when loading a lot of data simultaneously, an asynchronous approach is used: each post launches a separate task using async {}, and then all tasks are coordinated using awaitAll() to collect the results at the same time. This allows statistics to be queried in parallel without blocking the UI, ensuring fast response times even when there are many posts to process simultaneously.<br>2. In ChatDetailViewModel, fetching the local Room history and attaching the Firestore addSnapshotListener are launched in parallel on viewModelScope. Incoming snapshots fire on a background thread, and updates are posted to Compose state without blocking the UI. Additionally, the background WorkManager sync runs off the main thread, ensuring that neither message loading nor syncing ever freezes the interface.|3|
+|**Caching**|1. Regarding image management, a local caching strategy was designed using the Glide library, focused on improving the app's visual performance and reducing mobile data consumption. With this strategy, images displayed in sections such as the catalog or product history are automatically cached once downloaded. This means that if the user views the same images again later, they don't need to re-download them from the internet, significantly improving loading times and smoother browsing.<br>2. We load chat profile pictures (in both PagChat and ChatDetailScreen) with GlideImage (or AsyncImage with Coil) configured to cache images on disk and in memory. Once a user’s avatar or product image is loaded, subsequent views read it from the local cache instead of re-downloading, drastically speeding up rendering and cutting data usage, especially when scrolling through many chats or reopening a conversation.|3|
+|**Eventual connectivity**|  |4|
+|**Local Storage**|  |4|
+|**Multi-threading / Concurrency**|  |4|
+|**Caching**|  |4|
