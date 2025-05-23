@@ -1,3 +1,7 @@
+# Value Proposition
+
+# Micro-optimization strategy
+
 # List of Implemented Features
 | Description | Sprint| Technology |
 |:---|:---|:---|
