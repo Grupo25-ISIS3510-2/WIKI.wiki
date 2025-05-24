@@ -50,9 +50,6 @@ Based on its architecture and collected data, MarketAndes supports several monet
 - Subscription-based premium features for sellers, such as analytics dashboards, automatic reposting, or trend-based insights.
 - Data reports summarizing anonymized student buying trends, offered to bookstores, academic suppliers, or institutional partners.
 
-## Summary
-
-MarketAndes is not merely a platform for exchanging goods, but a dynamic, intelligent ecosystem that adapts to the behavior and context of its users. Through its integration of analytics, offline resilience, and modular feature design, the application provides measurable value both to its users and to potential stakeholders seeking insights into the university market.
 
 
 # Micro-optimization strategy
@@ -132,7 +129,7 @@ After implementing the changes, we profiled the application again using Flutter 
 
 ---
 
-### Summary of Results
+### Results
 
 | Metric                          | Before Optimization | After Optimization | Improvement        |
 |--------------------------------|----------------------|---------------------|--------------------|
@@ -173,6 +170,7 @@ These changes not only improve performance but also make the application more ma
 | Added cache for loading product images in the ProductDetailPage, ensuring faster display and offline access. | 3 | Flutter - Pablo Lara |
 | Implemented a BQ to track which types of university products are most in demand and how this demand changes throughout the semester, by recording purchases categorized by month in Firebase. | 3 | Flutter - Pablo Lara |
 | A view was created in the app that allows users to choose whether to list products for sale or exchange. Depending on the action, users can register their products through a simple and intuitive form, making it easier to list them on the platform. | 4 | Kotlin - Daniela|
+| The application's home page was modified to implement a filter that allows products to be filtered by category. | 4 | Flutter - Nicolas |
 ---
 
 # Strategies implemented
