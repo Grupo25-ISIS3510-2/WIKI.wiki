@@ -81,9 +81,9 @@ After implementing the changes, we profiled the application again using Flutter 
 
 | Metric                          | Before Optimization | After Optimization | Improvement        |
 |--------------------------------|----------------------|---------------------|--------------------|
-| CPU Frame Time                 | ~5.2s                | ~2.4s               | ✅ ~53% faster     |
-| Rebuild Scope                  | Entire Tree          | Isolated Widgets    | ✅ Reduced Overhead |
-| Paint & Build Complexity       | High                 | Low                 | ✅ Simplified Flow  |
+| CPU Frame Time                 | ~5.2s                | ~2.4s               | ~53% faster     |
+| Rebuild Scope                  | Entire Tree          | Isolated Widgets    | Reduced Overhead |
+| Paint & Build Complexity       | High                 | Low                 | Simplified Flow  |
 
 These changes not only improve performance but also make the application more maintainable and responsive under load.
 
