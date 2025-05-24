@@ -143,6 +143,135 @@ These changes not only improve performance but also make the application more ma
 
 
 
+# CPU Optimization Comparison in `MapaEncuentroPage`
+
+This document shows a before-and-after comparison of micro-optimizations made to the `MapaEncuentroPage` component, which renders an interactive map in Flutter between two users.
+
+---
+
+## Initial State
+
+The `_drawFrame` method initially had an execution time of approximately **3.1 seconds**, causing frame jank and rendering delays during map interactions.
+
+### CPU Chart Before Optimization
+
+```
+![Befor micro optimization](https://github.com/user-attachments/assets/28a30514-2475-4cec-af94-9448de188a8a)
+```
+
+---
+
+## Optimizations Applied
+
+### 1. Polyline Point Reduction
+
+```dart
+Polyline(
+  points: [
+    for (int i = 0; i < ruta.length; i += 5) ruta[i],
+  ],
+  strokeWidth: 4.0,
+  color: Colors.blueAccent,
+),
+```
+
+Reduced the number of points rendered to lighten graphical load without impacting the user experience.
+
+### 2. Tile Isolation Using `RepaintBoundary`
+
+```dart
+Expanded(
+  child: RepaintBoundary(
+    child: FlutterMap(
+      ...
+    ),
+  ),
+)
+```
+
+And inside the `TileLayer`:
+
+```dart
+tileBuilder: (context, tileWidget, tile) =>
+  RepaintBoundary(child: tileWidget),
+```
+
+Encapsulating tiles to prevent unnecessary global repainting when one tile updates.
+
+### 3. Correct Buffer Usage
+
+```dart
+keepBuffer: 2,
+backgroundColor: Colors.transparent,
+```
+
+Prevents continuous redrawing of out-of-view tiles and fixes type mismatch issues from previous usage of `false`.
+
+### 4. Frame-Safe State Updates
+
+```dart
+WidgetsBinding.instance.addPostFrameCallback((_) {
+  if (mounted) {
+    setState(() {
+      ruta = nuevaRuta;
+    });
+  }
+});
+```
+
+Delays `setState` until after the current frame to avoid interrupting rendering.
+
+### 5. Cancelable Routing Operations
+
+```dart
+_rutaPendiente?.cancel();
+
+final operation = CancelableOperation.fromFuture(
+  _obtenerRuta(inicio, fin),
+  onCancel: () {
+    print('Ruta cancelada antes de completarse');
+  },
+);
+_rutaPendiente = operation;
+```
+
+Prevents multiple routing calls from overlapping and overloading CPU during user movement or frequent updates.
+
+### 6. Default Location Fallback
+
+```dart
+if (!await Geolocator.isLocationServiceEnabled()) {
+  return MapaEncuentroModel.puntoAleatorioBogota();
+}
+```
+
+Prevents app from hanging on location fetch failure by providing a default fallback.
+
+### 7. Async-Aware Connectivity Check
+
+```dart
+final connectivityResult = await Connectivity().checkConnectivity();
+setState(() {
+  tieneConexion = connectivityResult != ConnectivityResult.none;
+});
+```
+
+Ensures map initialization only proceeds when connectivity is available.
+
+---
+
+## Final State
+
+After applying the above changes, `_drawFrame` time dropped to **2.2 seconds** with improved map fluidity and fewer UI hitches.
+
+### CPU Chart After Optimization
+
+```
+![after micro optimization](https://github.com/user-attachments/assets/8a18c9e4-77db-490d-ba05-7a9b5467c0f8)
+```
+
+---
+
 
 
 
