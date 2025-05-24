@@ -2,6 +2,11 @@
 
 # Micro-optimization strategy
 
+![sin mejora](https://github.com/user-attachments/assets/a59cb88d-0ba0-4c4c-9fb9-30300c3f4303)
+
+![con mejora](https://github.com/user-attachments/assets/f8d3e894-63ea-4675-91e6-0d1c3d6f8040)
+
+
 # List of Implemented Features
 | Description | Sprint| Technology |
 |:---|:---|:---|
