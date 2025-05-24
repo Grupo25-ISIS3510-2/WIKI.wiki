@@ -374,3 +374,4 @@ How many days have passed since the last interaction in each purchase-sale conve
 
 
 # Ethics video
+https://www.youtube.com/watch?v=0jZmaGBfyjo
