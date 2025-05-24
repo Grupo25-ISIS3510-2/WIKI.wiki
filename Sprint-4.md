@@ -1,5 +1,60 @@
 # Value Proposition
 
+**MarketAndes** is a data-driven marketplace tailored for university environments. It connects students through a platform that supports efficient buying, selling, and trading of academic products, while leveraging contextual and behavioral data to enhance user experience and optimize supply-demand dynamics.
+
+## Key Strengths and Value
+
+### Personalization and Adaptivity
+- The application dynamically adjusts its interface based on user interactions with categories, offering personalized product recommendations.
+- A dedicated module, "Products to Promote", highlights underrepresented categories to sellers, encouraging balanced supply across the catalog.
+
+### Offline Support and Reliability
+- Offline functionality includes caching of product images and local storage of user messages and posts, allowing access without internet connectivity.
+- The app queues messages sent offline and synchronizes them once connectivity is restored.
+- Integration with Firebase Authentication and Firestore ensures secure access, session management, and real-time updates.
+
+### Streamlined Transaction Flow
+- Key features like favorites, seller chat, and automated rating capture simplify the user journey from product discovery to transaction.
+- Location-based suggestions for meetup points help users coordinate exchanges efficiently.
+
+## Business Intelligence Alignment
+
+The application is built with specific business questions in mind to enable continuous improvement:
+
+- **How does showing users low-supply interests affect the number of posts in those categories?**  
+  Evaluates the effectiveness of promoting underrepresented categories to encourage new listings.
+
+- **How much do users interact with the "My Posts" feature in MarketAndes?**  
+  Analyzes usage data to assess the perceived usefulness of the feature and guide future interface adjustments.
+
+- **Are users using the suggested meetup points on the map when arranging transactions?**  
+  Monitors adoption rates of the map feature to improve usability or reallocate resources.
+
+- **How does saving products as favorites impact users' purchasing behavior?**  
+  Measures the conversion impact of the favorites feature to validate its influence on user engagement and purchase likelihood.
+
+- **What types of university products are most in demand within the university area, and how does this demand vary throughout the semester?**  
+  Uses semester-based purchase data to forecast trends and support recommendations, promotions, or third-party partnerships.
+
+- **How does tracking category interactions influence the personalization of the user experience in MarketAndes?**  
+  Analyzes how category interaction data improves navigation, visibility, and relevance of product listings.
+
+- **Which action do users most often choose between "Sell" and "Trade," and how does their choice vary by day of the week?**  
+  Informs interface and UX design decisions based on user intent trends.
+
+## Revenue Model Potential
+
+Based on its architecture and collected data, MarketAndes supports several monetization strategies:
+
+- Sponsored product placements or local business advertising targeting the university demographic.
+- Subscription-based premium features for sellers, such as analytics dashboards, automatic reposting, or trend-based insights.
+- Data reports summarizing anonymized student buying trends, offered to bookstores, academic suppliers, or institutional partners.
+
+## Summary
+
+MarketAndes is not merely a platform for exchanging goods, but a dynamic, intelligent ecosystem that adapts to the behavior and context of its users. Through its integration of analytics, offline resilience, and modular feature design, the application provides measurable value both to its users and to potential stakeholders seeking insights into the university market.
+
+
 # Micro-optimization strategy
 
 ## Micro-optimization in CPU (Flutter)
