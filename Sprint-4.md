@@ -266,9 +266,8 @@ After applying the above changes, `_drawFrame` time dropped to **2.2 seconds** w
 
 ### CPU Chart After Optimization
 
-```
 ![after micro optimization](https://github.com/user-attachments/assets/8a18c9e4-77db-490d-ba05-7a9b5467c0f8)
-```
+
 
 ---
 
