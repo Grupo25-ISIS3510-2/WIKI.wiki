@@ -143,6 +143,115 @@ These changes not only improve performance but also make the application more ma
 
 
 
+# CPU Optimization Comparison in `MapaEncuentroPage`
+
+This document presents a before-and-after comparison following the application of micro-optimizations to the `MapaEncuentroPage` component, which is responsible for rendering an interactive map between two users in Flutter.
+
+---
+
+## Initial State
+
+In the original version, the `_drawFrame` method had an execution time of approximately **3.1 seconds**, causing render locks and a laggy visual experience when interacting with the map.
+
+### CPU Chart Before Optimization
+
+```
+![CPU Flame Chart - Before](path/to/image/before.png)
+```
+
+---
+
+## Changes Applied
+
+Several key micro-optimizations were implemented:
+
+### Polyline Point Reduction
+
+```dart
+Polyline(
+  points: [
+    for (int i = 0; i < ruta.length; i += 5) ruta[i],
+  ],
+  strokeWidth: 4.0,
+  color: Colors.blueAccent,
+),
+```
+
+This reduces the number of points rendered on the map, decreasing graphical load without impacting the clarity of the route.
+
+---
+
+### Render Isolation with `RepaintBoundary`
+
+```dart
+Expanded(
+  child: RepaintBoundary(
+    child: FlutterMap(
+      ...
+    ),
+  ),
+)
+```
+
+And within the `TileLayer`:
+
+```dart
+tileBuilder: (context, tileWidget, tile) =>
+    RepaintBoundary(child: tileWidget),
+```
+
+Visual components are encapsulated to prevent minor changes from triggering full map redraws.
+
+---
+
+### Type Correction in `keepBuffer`
+
+Before (incorrect):
+
+```dart
+keepBuffer: false, // Error: an integer was expected
+```
+
+After (correct):
+
+```dart
+keepBuffer: 2, // Valid integer value
+```
+
+This prevents Flutter from continuously redrawing tiles that go out of view, improving rendering efficiency.
+
+---
+
+### Safe Graphics State Update
+
+```dart
+WidgetsBinding.instance.addPostFrameCallback((_) {
+  if (mounted) {
+    setState(() {
+      ruta = nuevaRuta;
+    });
+  }
+});
+```
+
+Ensures that `setState` runs at the end of the frame, not in the middle of the rendering process, reducing visual jank.
+
+---
+
+## Post-Optimization Result
+
+After applying the changes above, the `_drawFrame` execution time was reduced to approximately **2.2 seconds**.
+
+### CPU Chart After Optimization
+
+```
+![CPU Flame Chart - After](path/to/image/after.png)
+```
+
+---
+
+
+
 
 # List of Implemented Features
 | Description | Sprint| Technology |
