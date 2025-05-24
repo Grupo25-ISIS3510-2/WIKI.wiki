@@ -345,6 +345,7 @@ After applying the above changes, `_drawFrame` time dropped to **2.2 seconds** w
 | **Eventual connectivity - Register (Implemented by Joan Amaya)** | The registration process checks for active internet before submitting. If no connection is found, the registration button is disabled, and re-enabled once the network returns. This prevents partial or failed registration entries in Firestore. | 3 |
 | **Eventual connectivity - Offline login recovery (Implemented by Joan Amaya)** | When a user logs in using offline credentials (stored via Hive), a snackbar appears upon reconnection offering to reload the full app state. If accepted, it re-authenticates and syncs user data with Firestore, ensuring the UI is fully updated. | 3 |
 | **Local Storage - Offline users using Hive (Implemented by Joan Amaya)** | Users who log in offline have their credentials and basic profile stored in Hive. This enables authentication without internet and supports delayed syncing. Once reconnected, the app refreshes the session with Firebase and ensures full feature availability. | 3 |
+| **Caching - Exchange Images (Implemented by Joan Amaya)** | For the new product exchange feature, product images are automatically cached using `flutter_cache_manager`. Once an image is downloaded, it is stored locally and reused in future sessions—even offline. This improves perceived performance, reduces image loading times, and allows users to browse exchange items seamlessly without relying on network availability. | 4 |
 
 
 # Business Questions
