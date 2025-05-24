@@ -305,6 +305,7 @@ After applying the above changes, `_drawFrame` time dropped to **2.2 seconds** w
 | The application's home page was modified to implement a filter that allows products to be filtered by category. | 4 | Flutter - Nicolas |
 | Exchange products listing screen with offline-first support     |   4    | Kotlin – Juan Jose |
 | Exchange product detail screen with caching and seller lookup   |   4    | Kotlin – Juan Jose |
+| A new protected view “My Products” was implemented, allowing users to view only the products they have published. Each visit to this screen is recorded in Firebase to analyze seller engagement patterns. | 4 | Flutter – Pablo Lara |
 ---
 
 # Strategies implemented
