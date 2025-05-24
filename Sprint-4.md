@@ -2,11 +2,11 @@
 
 # Micro-optimization strategy
 
-## 🧠 Micro-optimization in CPU (Flutter)
+## Micro-optimization in CPU (Flutter)
 
 In this section, we document the process of designing, implementing, and justifying micro-optimization strategies in our Flutter application. We start by profiling the app before applying any optimizations, then introduce targeted improvements in code, and finally measure the new performance using Flutter DevTools.
 
-### ⚙️ Initial Performance Profiling
+### Initial Performance Profiling
 
 Before applying any micro-optimizations, we profiled the application using the **CPU Flame Chart** tool in **Flutter DevTools**. The chart below shows high CPU usage, with frame times exceeding 5 seconds. This indicates a bottleneck in the widget rebuild and paint pipeline.
 
@@ -17,7 +17,7 @@ Before applying any micro-optimizations, we profiled the application using the *
 - The `build` and `paint` phases consumed excessive CPU time.
 - Some widgets were being rebuilt even when their state hadn't changed.
 
-### 🔍 Bottleneck Example Before Optimization
+### Bottleneck Example Before Optimization
 
 Before optimization, we were rebuilding the entire widget tree every time a counter was incremented:
 
@@ -32,7 +32,7 @@ This caused the entire widget subtree to rebuild, even if only one value was upd
 
 ---
 
-### 🛠️ Micro-Optimization Implementation
+### Micro-Optimization Implementation
 
 To optimize, we introduced the following strategies:
 
@@ -40,7 +40,7 @@ To optimize, we introduced the following strategies:
 2. **Minimization of rebuild scope** by extracting widgets into smaller components.
 3. **Use of `const` constructors** and stateless widgets to reduce build overhead.
 
-#### ✅ Optimized Code Example
+#### Optimized Code Example
 
 ```dart
 final ValueNotifier<int> counter = ValueNotifier<int>(0);
@@ -64,7 +64,7 @@ This change ensures that only the `Text` widget is rebuilt when the counter upda
 
 ---
 
-### 📈 Performance After Optimization
+### Performance After Optimization
 
 After implementing the changes, we profiled the application again using Flutter DevTools. The flame chart shows a **significant reduction in frame time and CPU usage** — dropping from over 5 seconds to around 2.4 seconds.
 
@@ -77,7 +77,7 @@ After implementing the changes, we profiled the application again using Flutter 
 
 ---
 
-### ✅ Summary of Results
+### Summary of Results
 
 | Metric                          | Before Optimization | After Optimization | Improvement        |
 |--------------------------------|----------------------|---------------------|--------------------|
@@ -89,9 +89,6 @@ These changes not only improve performance but also make the application more ma
 
 ---
 
-### 📌 Conclusion
-
-This micro-optimization exercise demonstrates how targeted code changes can significantly improve CPU performance in a Flutter application. By analyzing flame charts and carefully applying optimization strategies like `ValueListenableBuilder` and widget extraction, we achieved measurable performance gains that directly benefit the user experience.
 
 
 
